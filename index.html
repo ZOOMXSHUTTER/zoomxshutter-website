@@ -1,0 +1,3152 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>PARTH MISHRA (ZOOMXSHUTTER) — Adventure, Automotive &amp; Expedition Filmmaker</title>
+  <meta name="description" content="Parth Mishra (ZOOMXSHUTTER) — Senior Adventure, Automotive &amp; Expedition Filmmaker, Cinematographer, and Video Editor based in New Delhi, India." />
+
+  <!-- Typography: Mont Heavy (paired with Montserrat 700/800/900) + Poppins Light (300) / Regular (400) / Medium (500) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0B0A09',
+            basalt: '#141210',
+            stonePanel: '#191614',
+            amberGold: '#E0A254',
+            copper: '#C67242',
+            himalayanSand: '#D7C2A0',
+            ivory: '#F6F4EF',
+            warmStone: '#E4DFD5',
+            mutedStone: '#C7C3B9',
+          },
+          fontFamily: {
+            display: ['Mont', 'Montserrat', 'system-ui', 'sans-serif'],
+            sans: ['Poppins', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            cinema: '0 28px 72px -20px rgba(0, 0, 0, 0.82)',
+            amberGlow: '0 0 38px -6px rgba(224, 162, 84, 0.36)',
+            cardDepth: '0 20px 52px -18px rgba(0, 0, 0, 0.68), inset 0 1px 0 0 rgba(246, 244, 239, 0.08)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    @import url('https://fonts.cdnfonts.com/css/mont');
+
+    /* =========================================================================
+       1. LUXURY EXPEDITION CINEMA TOKENS & TYPOGRAPHY SYSTEM
+       ========================================================================= */
+    :root {
+      --font-display: 'Mont', 'Montserrat', system-ui, sans-serif;
+      --font-body: 'Poppins', system-ui, sans-serif;
+
+      /* Dynamic Scroll-Interpolated Film-Grade Atmosphere */
+      --bg-color: #0B0A09;
+      --glow-a: rgba(224, 162, 84, 0.16);
+      --glow-b: rgba(198, 114, 66, 0.11);
+
+      --border-subtle: rgba(224, 162, 84, 0.16);
+      --border-strong: rgba(224, 162, 84, 0.48);
+
+      --scroll: 0;
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+      --apple-spring: cubic-bezier(0.22, 1, 0.36, 1);
+      --odo-ease: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      background-color: #0B0A09;
+      color: #F6F4EF;
+      font-family: var(--font-body);
+      font-size: 16px;
+      scroll-behavior: auto;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-color);
+      color: #E4DFD5;
+      font-family: var(--font-body);
+      font-weight: 400;
+      font-size: 15px;
+      line-height: 1.72;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    @media (min-width: 640px) {
+      body { font-size: 16px; }
+    }
+
+    /* Mont Heavy / Bold Geometric Headlines */
+    .font-display-heavy {
+      font-family: var(--font-display);
+      font-weight: 900;
+      letter-spacing: -0.025em;
+      line-height: 1.07;
+    }
+
+    .font-display-bold {
+      font-family: var(--font-display);
+      font-weight: 800;
+      letter-spacing: -0.022em;
+      line-height: 1.13;
+    }
+
+    /* Spacious Poppins Light (300) Editorial Leads */
+    .lead-light {
+      font-family: var(--font-body);
+      font-weight: 300;
+      line-height: 1.66;
+      color: #F2EFE9;
+    }
+
+    /* Crisp Tabular Numbers (Strict Poppins / Mont, Zero Monospace) */
+    .tabular-ui {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Warm Stone Elevated Cinema Cards */
+    .cinema-card {
+      position: relative;
+      background: linear-gradient(155deg, rgba(25, 22, 20, 0.90) 0%, rgba(16, 14, 12, 0.93) 100%);
+      border: 1px solid var(--border-subtle);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      box-shadow: 0 22px 54px -20px rgba(0, 0, 0, 0.76), inset 0 1px 0 0 rgba(246, 244, 239, 0.07);
+      transition: border-color 0.36s var(--apple-spring),
+                  transform 0.48s var(--apple-spring),
+                  box-shadow 0.42s var(--apple-spring);
+    }
+    .cinema-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      padding: 1px;
+      background: linear-gradient(135deg, rgba(224, 162, 84, 0.34), transparent 38%, transparent 74%, rgba(215, 194, 160, 0.16));
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      opacity: 0.45;
+      pointer-events: none;
+      transition: opacity 0.36s ease;
+    }
+    .cinema-card:hover {
+      border-color: var(--border-strong);
+      box-shadow: 0 28px 66px -20px rgba(0, 0, 0, 0.86), 0 0 38px -12px rgba(224, 162, 84, 0.24);
+    }
+    .cinema-card:hover::before {
+      opacity: 1;
+    }
+
+    /* =========================================================================
+       2. FILM-GRADE ATMOSPHERE, 35MM GRAIN & KEN BURNS MOTION
+       ========================================================================= */
+    #atmosphere-layer {
+      background:
+        radial-gradient(64vw 54vh at calc(80% - var(--scroll) * 48%) calc(18% + var(--scroll) * 44%), var(--glow-a), transparent 72%),
+        radial-gradient(56vw 48vh at calc(16% + var(--scroll) * 54%) calc(82% - var(--scroll) * 40%), var(--glow-b), transparent 72%);
+    }
+
+    .anamorphic-flare {
+      background: radial-gradient(ellipse 70% 15% at 50% 50%, rgba(224, 162, 84, 0.26) 0%, rgba(198, 114, 66, 0.10) 46%, transparent 78%);
+      filter: blur(22px);
+    }
+
+    @keyframes kenBurnsSlow {
+      0%   { transform: scale(1.03) translate3d(0%, 0%, 0); }
+      50%  { transform: scale(1.09) translate3d(-1.1%, -0.8%, 0); }
+      100% { transform: scale(1.03) translate3d(0%, 0%, 0); }
+    }
+    .ken-burns {
+      animation: kenBurnsSlow 28s ease-in-out infinite;
+    }
+
+    /* =========================================================================
+       3. ANIMATED TEXT — HERO MASKED FOCUS-PULL, GOLD SWEEP & SECTION MASKS
+       ========================================================================= */
+    .hero-mask-line {
+      display: block;
+      overflow: hidden;
+      padding-bottom: 0.08em;
+      margin-bottom: -0.06em;
+    }
+    .hero-mask-inner {
+      display: inline-block;
+      opacity: 0;
+      transform: translate3d(0, 106%, 0);
+      filter: blur(10px);
+      will-change: transform, opacity, filter;
+      transition: transform 1.05s var(--apple-spring),
+                  opacity 0.9s var(--apple-spring),
+                  filter 1.0s var(--apple-spring);
+    }
+    body.hero-ready .hero-mask-inner {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+      filter: blur(0px);
+    }
+    body.hero-ready .hero-mask-line:nth-child(2) .hero-mask-inner {
+      transition-delay: 0.14s;
+    }
+
+    .hero-stagger {
+      opacity: 0;
+      transform: translate3d(0, 22px, 0);
+      transition: transform 0.9s var(--apple-spring), opacity 0.85s var(--apple-spring);
+      will-change: transform, opacity;
+    }
+    body.hero-ready .hero-stagger {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+    body.hero-ready .hero-stagger-1 { transition-delay: 0.04s; }
+    body.hero-ready .hero-stagger-2 { transition-delay: 0.28s; }
+    body.hero-ready .hero-stagger-3 { transition-delay: 0.38s; }
+    body.hero-ready .hero-stagger-4 { transition-delay: 0.48s; }
+
+    /* Golden-Hour Light Sweep Across Hero Accent Word */
+    @keyframes goldenShimmer {
+      0%, 20% { background-position: 200% 50%; }
+      55%, 100% { background-position: -100% 50%; }
+    }
+    .gold-sweep-word {
+      background: linear-gradient(110deg, #E0A254 0%, #D7C2A0 34%, #FFF6E2 48%, #E0A254 62%, #C67242 100%);
+      background-size: 240% 100%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: goldenShimmer 6.5s ease-in-out infinite;
+    }
+
+    /* Masked Section H2 Reveal with Letter-Spacing Settle */
+    .section-mask-wrap {
+      display: block;
+      overflow: hidden;
+      padding-bottom: 0.08em;
+      margin-bottom: -0.06em;
+    }
+    .section-mask-line {
+      display: inline-block;
+      opacity: 0;
+      transform: translate3d(0, 104%, 0);
+      letter-spacing: 0.015em;
+      will-change: transform, opacity, letter-spacing;
+      transition: transform 0.92s var(--apple-spring),
+                  opacity 0.78s var(--apple-spring),
+                  letter-spacing 0.95s var(--apple-spring);
+    }
+    .heading-reveal.is-revealed .section-mask-line {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+      letter-spacing: -0.025em;
+    }
+    .heading-reveal.is-revealed .section-mask-wrap:nth-child(2) .section-mask-line {
+      transition-delay: 0.1s;
+    }
+    .heading-reveal.is-revealed .section-mask-wrap:nth-child(3) .section-mask-line {
+      transition-delay: 0.2s;
+    }
+
+    /* Apple Scroll-Scrubbed Word-by-Word Manifesto */
+    .manifesto-word {
+      display: inline-block;
+      margin-right: 0.28em;
+      opacity: 0.20;
+      color: #F6F4EF;
+      transform: translate3d(0, 3px, 0);
+      will-change: opacity, transform;
+    }
+    .manifesto-word.is-key-phrase {
+      color: #E0A254;
+      font-weight: 500;
+    }
+
+    /* =========================================================================
+       4. ANIMATED IMPORTANT NUMBERS — VERTICAL ODOMETER ROLL & INLINE SWEEP
+       ========================================================================= */
+    .odo-wrap {
+      display: inline-flex;
+      align-items: baseline;
+      position: relative;
+      font-variant-numeric: tabular-nums;
+      line-height: 1.08;
+    }
+    .odo-slot {
+      display: inline-flex;
+      height: 1.08em;
+      overflow: hidden;
+      vertical-align: bottom;
+    }
+    .odo-strip {
+      display: flex;
+      flex-direction: column;
+      transform: translate3d(0, 0, 0);
+      will-change: transform;
+      transition: transform 1.25s var(--odo-ease);
+    }
+    .odo-digit {
+      height: 1.08em;
+      line-height: 1.08em;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .odo-static {
+      display: inline-flex;
+      align-items: center;
+      height: 1.08em;
+      line-height: 1.08em;
+    }
+
+    /* Golden Completion Sheen on Odometer KPI Cards */
+    .kpi-sheen-layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(115deg, transparent 22%, rgba(224, 162, 84, 0.18) 48%, rgba(255, 245, 224, 0.14) 52%, transparent 76%);
+      transform: translate3d(-125%, 0, 0);
+      opacity: 0;
+      will-change: transform, opacity;
+    }
+    .kpi-card.is-odometer-done .kpi-sheen-layer {
+      animation: kpiSheenSweep 1.15s var(--apple-spring) forwards;
+    }
+    @keyframes kpiSheenSweep {
+      0%   { transform: translate3d(-120%, 0, 0); opacity: 0; }
+      20%  { opacity: 1; }
+      100% { transform: translate3d(135%, 0, 0); opacity: 0; }
+    }
+
+    /* Inline Highlighted Numbers with Animated Golden Underline Sweep */
+    .inline-stat {
+      position: relative;
+      display: inline-block;
+      color: #F6F4EF;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      padding-bottom: 1px;
+    }
+    .inline-stat::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 1.5px;
+      background: linear-gradient(90deg, #C67242, #E0A254, #D7C2A0);
+      transform-origin: left center;
+      transform: scaleX(0);
+      transition: transform 0.85s var(--apple-spring) 0.15s;
+    }
+    .inline-stat.is-counted::after {
+      transform: scaleX(1);
+    }
+
+    /* =========================================================================
+       5. STICKY HERO-TO-FLAGSHIP CINEMA FRAME MORPH (APPLE PRODUCT-PAGE STYLE)
+       ========================================================================= */
+    .hero-morph-stage {
+      position: relative;
+    }
+    @media (min-width: 960px) and (min-height: 720px) {
+      .hero-morph-stage.is-sticky-ready {
+        min-height: 210vh;
+      }
+      .hero-morph-stage.is-sticky-ready .hero-sticky-viewport {
+        position: sticky;
+        top: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+      }
+      .hero-morph-stage.is-sticky-ready .flagship-morph-overlay {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        align-items: center;
+      }
+    }
+
+    /* =========================================================================
+       6. PERSPECTIVE UNFOLD, SPRING MORPH PILLS, TABS & ACCORDIONS
+       ========================================================================= */
+    .unfold-card {
+      opacity: 0;
+      transform: perspective(1150px) translate3d(0, 30px, 0) rotateX(4deg) scale(0.978);
+      transform-origin: center top;
+      transition: opacity 0.78s var(--apple-spring),
+                  transform 0.88s var(--apple-spring);
+      will-change: transform, opacity;
+    }
+    .unfold-card.is-revealed {
+      opacity: 1;
+      transform: perspective(1150px) translate3d(0, 0, 0) rotateX(0deg) scale(1);
+    }
+
+    /* Critically Damped Spring-Sliding Morph Pills */
+    .morph-pill {
+      transition: transform 0.46s var(--apple-spring),
+                  width 0.46s var(--apple-spring),
+                  opacity 0.28s ease;
+      will-change: transform, width;
+    }
+
+    /* Animated Height & Crossfade-Scale Tab Stage */
+    .morph-tab-stage {
+      position: relative;
+      transition: height 0.46s var(--apple-spring);
+    }
+    .morph-tab-panel {
+      transition: opacity 0.38s var(--apple-spring),
+                  transform 0.44s var(--apple-spring),
+                  visibility 0.38s;
+      will-change: transform, opacity;
+    }
+    .morph-tab-panel.panel-hidden {
+      position: absolute;
+      inset: 0 0 auto 0;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translate3d(0, 14px, 0) scale(0.985);
+    }
+    .morph-tab-panel.panel-active {
+      position: relative;
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translate3d(0, 0, 0) scale(1);
+    }
+
+    /* Smooth Expandable Career Accordions */
+    .role-accordion-body {
+      display: grid;
+      grid-template-rows: 0fr;
+      opacity: 0.35;
+      transition: grid-template-rows 0.44s var(--apple-spring), opacity 0.34s ease;
+    }
+    .role-card.is-expanded .role-accordion-body {
+      grid-template-rows: 1fr;
+      opacity: 1;
+    }
+    .role-accordion-inner { overflow: hidden; }
+    .role-chevron {
+      transition: transform 0.38s var(--apple-spring), background-color 0.3s ease, border-color 0.3s ease;
+    }
+    .role-card.is-expanded .role-chevron {
+      transform: rotate(180deg);
+      background-color: rgba(224, 162, 84, 0.16);
+      border-color: rgba(224, 162, 84, 0.55);
+    }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* =========================================================================
+       7. SOFT WARM OPTICAL CURSOR (PC FINE POINTER ONLY — ZERO CROSSHAIRS)
+       ========================================================================= */
+    #optical-cursor {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 24px;
+      height: 24px;
+      margin-left: -12px;
+      margin-top: -12px;
+      border-radius: 9999px;
+      pointer-events: none;
+      z-index: 90;
+      opacity: 0;
+      border: 1.5px solid rgba(224, 162, 84, 0.52);
+      background: radial-gradient(circle, rgba(224, 162, 84, 0.24) 0%, rgba(224, 162, 84, 0.02) 72%);
+      box-shadow: 0 0 22px rgba(224, 162, 84, 0.22);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: width 0.34s var(--apple-spring),
+                  height 0.34s var(--apple-spring),
+                  margin 0.34s var(--apple-spring),
+                  background 0.28s ease,
+                  border-color 0.28s ease,
+                  opacity 0.24s ease;
+      will-change: transform;
+    }
+    #optical-cursor.is-visible { opacity: 0.9; }
+    #optical-cursor.is-link {
+      opacity: 0.96;
+      width: 42px;
+      height: 42px;
+      margin-left: -21px;
+      margin-top: -21px;
+      border-color: rgba(246, 244, 239, 0.62);
+      background: rgba(224, 162, 84, 0.12);
+    }
+    #optical-cursor.is-pill {
+      opacity: 1;
+      width: 128px;
+      height: 40px;
+      margin-left: -64px;
+      margin-top: -20px;
+      border-color: #E0A254;
+      background: rgba(11, 10, 9, 0.90);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.65), 0 0 26px rgba(224, 162, 84, 0.34);
+    }
+    @media (hover: none), (pointer: coarse), (max-width: 900px) {
+      #optical-cursor { display: none !important; }
+    }
+
+    .mobile-dock-safe {
+      bottom: max(12px, var(--safe-bottom));
+    }
+
+    /* Atmospheric Offline Cinema Poster Fallback */
+    .poster-fallback {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at 28% 24%, rgba(224, 162, 84, 0.28), rgba(20, 18, 16, 0.96) 66%, #0B0A09 100%);
+      padding: 20px;
+      text-align: center;
+      z-index: 0;
+    }
+
+    /* Reduced Motion Accessibility */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+      .hero-mask-inner, .hero-stagger, .section-mask-line, .unfold-card, .manifesto-word {
+        opacity: 1 !important;
+        transform: none !important;
+        filter: none !important;
+      }
+      .inline-stat::after { transform: scaleX(1) !important; }
+      #optical-cursor { display: none !important; }
+    }
+
+    /* =========================================================================
+       8. LANDSCAPE PDF EXPORT / PRINT STYLESHEET
+       ========================================================================= */
+    @page {
+      size: A4 landscape;
+      margin: 10mm;
+    }
+    @media print {
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+      body {
+        background: #0B0A09 !important;
+        color: #E4DFD5 !important;
+      }
+      #top-bar, #chapter-hairline-rail, #mobile-dock, #deck-controls,
+      #optical-cursor, #flip-backdrop, #flip-clone, #video-modal,
+      #overview-modal, #toast-banner, #marquee-ribbon, #grain-overlay {
+        display: none !important;
+      }
+      .hero-morph-stage, .hero-sticky-viewport, .flagship-morph-overlay,
+      #hero-content-layer, #flagship-content-layer {
+        position: static !important;
+        min-height: auto !important;
+        opacity: 1 !important;
+        transform: none !important;
+        pointer-events: auto !important;
+      }
+      #hero-backdrop-wrap { display: none !important; }
+      .hero-mask-inner, .hero-stagger, .section-mask-line, .unfold-card, .manifesto-word {
+        opacity: 1 !important;
+        transform: none !important;
+        filter: none !important;
+      }
+      .inline-stat::after { transform: scaleX(1) !important; }
+      section {
+        break-inside: avoid;
+        page-break-after: always;
+        padding-top: 24px !important;
+        padding-bottom: 24px !important;
+      }
+      .role-accordion-body {
+        grid-template-rows: 1fr !important;
+        opacity: 1 !important;
+      }
+      .morph-tab-panel {
+        position: static !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        transform: none !important;
+        margin-bottom: 18px !important;
+      }
+    }
+  </style>
+</head>
+
+<body class="text-warmStone font-sans selection:bg-amberGold selection:text-obsidian">
+
+  <!-- =========================================================================
+       BACKGROUND LAYER 1: DYNAMIC FILM-GRADE ATMOSPHERE + 35MM FILM GRAIN
+       ========================================================================= -->
+  <div id="atmosphere-layer" class="fixed inset-0 pointer-events-none z-0" aria-hidden="true"></div>
+
+  <!-- Pure Inline SVG 35mm Film Grain (Ultra-subtle 0.03 opacity, pointer-events: none) -->
+  <svg id="grain-overlay" class="fixed inset-0 w-full h-full pointer-events-none z-[1] opacity-[0.03] mix-blend-overlay" aria-hidden="true">
+    <filter id="cinemaGrainFilter">
+      <feTurbulence type="fractalNoise" baseFrequency="0.78" numOctaves="3" stitchTiles="stitch" />
+      <feColorMatrix type="saturate" values="0" />
+    </filter>
+    <rect width="100%" height="100%" filter="url(#cinemaGrainFilter)" />
+  </svg>
+
+  <!-- =========================================================================
+       BACKGROUND LAYER 2: MORPHING HIMALAYAN RIDGE & GOLDEN CONTOUR SVG BACKDROP
+       ========================================================================= -->
+  <div class="fixed inset-0 pointer-events-none z-[1] overflow-hidden" aria-hidden="true">
+    <svg id="mountain-canvas" class="w-full h-full opacity-[0.12]" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" fill="none">
+      <defs>
+        <linearGradient id="ridgeFillGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#E0A254" stop-opacity="0.24" />
+          <stop offset="100%" stop-color="#0B0A09" stop-opacity="0" />
+        </linearGradient>
+        <linearGradient id="ridgeStrokeGrad" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#C67242" stop-opacity="0.25" />
+          <stop offset="50%" stop-color="#E0A254" stop-opacity="0.95" />
+          <stop offset="100%" stop-color="#D7C2A0" stop-opacity="0.35" />
+        </linearGradient>
+      </defs>
+
+      <!-- Distant Himalayan Ridge Silhouette -->
+      <path id="ridge-back" d="M-40,620 C160,520 340,460 540,510 C760,565 940,390 1160,440 C1310,475 1400,430 1480,455 L1480,920 L-40,920 Z" fill="url(#ridgeFillGrad)" opacity="0.55" />
+      <!-- Mid-Range Morphing Mountain Crest -->
+      <path id="ridge-mid" d="M-40,695 C190,605 380,665 620,565 C840,475 1030,585 1250,490 C1355,445 1425,495 1480,520" stroke="url(#ridgeStrokeGrad)" stroke-width="1.25" />
+      <!-- Fine Golden Elevation Contours -->
+      <path id="contour-1" d="M-60,745 C220,660 440,730 710,635 C950,550 1170,665 1500,560" stroke="#D7C2A0" stroke-width="0.9" opacity="0.72" />
+      <path id="contour-2" d="M-60,805 C260,720 490,795 760,700 C1000,620 1210,725 1500,635" stroke="#E0A254" stroke-width="0.8" opacity="0.48" />
+
+      <!-- Soft Elevated Horizon Arcs -->
+      <g id="horizon-arcs" stroke="#D7C2A0" stroke-width="0.8" opacity="0.48" style="transform-origin: 1180px 210px;">
+        <ellipse cx="1180" cy="210" rx="340" ry="165" />
+        <ellipse cx="1180" cy="210" rx="245" ry="118" opacity="0.7" />
+        <ellipse cx="1180" cy="210" rx="150" ry="72" opacity="0.45" />
+      </g>
+    </svg>
+  </div>
+
+  <!-- Soft Warm Optical Light Cursor (Desktop Fine Pointer Only) -->
+  <div id="optical-cursor" aria-hidden="true">
+    <span id="optical-cursor-text" class="hidden font-display-bold text-[11px] tracking-[0.12em] text-amberGold uppercase whitespace-nowrap">WATCH FILM</span>
+  </div>
+
+  <!-- =========================================================================
+       TOP HEADER BAR (FROSTED OBSIDIAN GLASS + SLIDING SPRING NAV PILL)
+       ========================================================================= -->
+  <header id="top-bar" class="fixed top-0 inset-x-0 h-[66px] lg:h-[74px] z-40 bg-obsidian/82 backdrop-blur-2xl border-b border-ivory/10">
+    <!-- Golden Scroll Progress Hairline -->
+    <div id="top-progress-bar" class="absolute left-0 bottom-[-1px] h-[2px] w-full origin-left bg-gradient-to-r from-copper via-amberGold to-himalayanSand pointer-events-none" style="transform: scaleX(0);"></div>
+
+    <div class="max-w-[1440px] mx-auto h-full px-4 sm:px-6 lg:px-10 flex items-center justify-between gap-4">
+
+      <!-- Brand Identity -->
+      <a href="#hero" data-chapter-jump="hero" class="flex items-baseline gap-2 shrink-0 group focus:outline-none">
+        <span class="font-display-heavy text-[15px] sm:text-[17px] tracking-[-0.02em] text-ivory group-hover:text-amberGold transition-colors">
+          PARTH MISHRA
+        </span>
+        <span class="hidden sm:inline text-xs font-medium tracking-[0.14em] uppercase text-amberGold/90">
+          ZoomXShutter
+        </span>
+      </a>
+
+      <!-- Desktop Spring-Sliding Pill Navigation (>= 1024px) -->
+      <nav id="desktop-nav" class="hidden lg:flex items-center relative p-1 rounded-full bg-basalt/90 border border-ivory/10 text-[13px] font-medium" aria-label="Portfolio Chapters">
+        <div id="desktop-nav-pill" class="morph-pill absolute top-1 bottom-1 left-0 rounded-full bg-amberGold shadow-amberGlow pointer-events-none z-0 opacity-0"></div>
+
+        <a href="#featured" data-nav-chapter="featured" class="desktop-nav-item relative z-10 px-3.5 py-1.5 rounded-full text-mutedStone hover:text-ivory transition-colors">Flagship</a>
+        <a href="#records" data-nav-chapter="records" class="desktop-nav-item relative z-10 px-3.5 py-1.5 rounded-full text-mutedStone hover:text-ivory transition-colors">Impact</a>
+        <a href="#approach" data-nav-chapter="approach" class="desktop-nav-item relative z-10 px-3.5 py-1.5 rounded-full text-mutedStone hover:text-ivory transition-colors">Approach</a>
+        <a href="#experience" data-nav-chapter="experience" class="desktop-nav-item relative z-10 px-3.5 py-1.5 rounded-full text-mutedStone hover:text-ivory transition-colors">Journey</a>
+        <a href="#work" data-nav-chapter="work" class="desktop-nav-item relative z-10 px-3.5 py-1.5 rounded-full text-mutedStone hover:text-ivory transition-colors">Films</a>
+        <a href="#capabilities" data-nav-chapter="capabilities" class="desktop-nav-item relative z-10 px-3.5 py-1.5 rounded-full text-mutedStone hover:text-ivory transition-colors">Craft &amp; AI</a>
+        <a href="#contact" data-nav-chapter="contact" class="desktop-nav-item relative z-10 px-3.5 py-1.5 rounded-full text-mutedStone hover:text-ivory transition-colors">Contact</a>
+      </nav>
+
+      <!-- Right Controls: Chapter Grid (G), PDF Export, SCROLL / DECK Switcher -->
+      <div class="flex items-center gap-2 shrink-0">
+        <button type="button" onclick="openOverviewModal()" title="Chapter Overview Grid (G)" class="hidden sm:inline-flex items-center justify-center w-9 h-9 rounded-full bg-basalt/90 hover:bg-stonePanel border border-ivory/12 hover:border-amberGold/60 text-warmStone hover:text-amberGold transition-colors" aria-label="Open Chapter Overview Grid">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        </button>
+
+        <button type="button" onclick="window.print()" title="Export Landscape PDF" class="hidden xl:inline-flex items-center px-3.5 h-9 rounded-full bg-basalt/90 hover:bg-stonePanel border border-ivory/12 hover:border-amberGold/60 text-xs font-medium text-warmStone hover:text-amberGold transition-colors" aria-label="Export Landscape PDF">
+          PDF
+        </button>
+
+        <div id="mode-switcher" class="relative flex items-center p-1 rounded-full bg-basalt/95 border border-ivory/14 text-xs font-semibold" role="group" aria-label="Presentation Mode Switcher">
+          <div id="mode-pill" class="morph-pill absolute top-1 bottom-1 left-1 rounded-full bg-amberGold pointer-events-none z-0"></div>
+          <button type="button" id="btn-mode-scroll" onclick="setExperienceMode('scroll')" class="relative z-10 px-3 py-1 rounded-full text-obsidian transition-colors">Scroll</button>
+          <button type="button" id="btn-mode-deck" onclick="setExperienceMode('deck')" class="relative z-10 px-3 py-1 rounded-full text-mutedStone hover:text-ivory transition-colors">Deck</button>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- =========================================================================
+       DESKTOP RIGHT-EDGE VERTICAL CHAPTER SCRUBBER RAIL (>= 1024px)
+       ========================================================================= -->
+  <aside id="chapter-hairline-rail" class="hidden lg:flex fixed right-5 top-1/2 -translate-y-1/2 z-30 flex-col items-center gap-4" aria-label="Chapter Scrubber">
+    <div id="rail-chapter-num" class="tabular-ui text-xs font-semibold text-amberGold tracking-widest">01</div>
+
+    <div class="relative flex flex-col items-center gap-3 py-2">
+      <div class="absolute top-0 bottom-0 left-1/2 -translate-x-1/2 w-[1px] bg-ivory/14 pointer-events-none"></div>
+      <div id="rail-fill-line" class="absolute top-0 left-1/2 -translate-x-1/2 w-[1.5px] bg-gradient-to-b from-amberGold to-copper origin-top pointer-events-none" style="height: 100%; transform: scaleY(0);"></div>
+      <div id="rail-dots-container" class="relative z-10 flex flex-col items-center gap-3.5">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+
+    <div id="rail-elevation" class="tabular-ui text-[12px] font-medium text-mutedStone tracking-wider" style="writing-mode: vertical-rl;">
+      LADAKH
+    </div>
+  </aside>
+
+  <!-- =========================================================================
+       PRESENTATION DECK CONTROLS (VISIBLE ONLY WHEN 'DECK' MODE IS ACTIVE)
+       ========================================================================= -->
+  <div id="deck-controls" class="fixed bottom-[88px] lg:bottom-7 left-1/2 -translate-x-1/2 z-40 hidden items-center gap-3 px-4 py-2 rounded-full bg-basalt/95 backdrop-blur-2xl border border-amberGold/40 shadow-cinema text-xs">
+    <button type="button" onclick="deckStep(-1)" class="w-10 h-10 rounded-full bg-obsidian hover:bg-amberGold hover:text-obsidian border border-ivory/14 text-ivory flex items-center justify-center transition-colors" aria-label="Previous Chapter">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
+    </button>
+
+    <div class="px-2 text-center min-w-[140px] sm:min-w-[195px]">
+      <div id="deck-index-label" class="tabular-ui font-semibold text-amberGold">01 / 08</div>
+      <div id="deck-title-label" class="text-xs text-warmStone truncate mt-0.5">Stories from the wild</div>
+    </div>
+
+    <button type="button" onclick="deckStep(1)" class="w-10 h-10 rounded-full bg-amberGold hover:bg-ivory text-obsidian flex items-center justify-center transition-colors" aria-label="Next Chapter">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg>
+    </button>
+
+    <div class="hidden md:flex items-center gap-2 pl-2.5 border-l border-ivory/12">
+      <button type="button" onclick="openOverviewModal()" class="px-3 py-1.5 rounded-full bg-obsidian hover:bg-stonePanel border border-ivory/12 text-mutedStone hover:text-ivory text-xs font-medium transition-colors">Grid (G)</button>
+      <button type="button" onclick="toggleFullscreen()" class="px-3 py-1.5 rounded-full bg-obsidian hover:bg-stonePanel border border-ivory/12 text-mutedStone hover:text-ivory text-xs font-medium transition-colors">Full (F)</button>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       MOBILE THUMB-ZONE FLOATING FROSTED BOTTOM DOCK (< 1024px)
+       ========================================================================= -->
+  <nav id="mobile-dock" class="lg:hidden fixed inset-x-3 mobile-dock-safe z-40 max-w-md mx-auto" aria-label="Mobile Bottom Navigation">
+    <div class="relative grid grid-cols-5 items-center p-1.5 rounded-2xl bg-basalt/92 backdrop-blur-2xl border border-ivory/14 shadow-cinema">
+      <div id="mobile-dock-pill" class="morph-pill absolute top-1.5 bottom-1.5 left-0 rounded-xl bg-amberGold/20 border border-amberGold/60 pointer-events-none z-0 opacity-0"></div>
+
+      <a href="#featured" data-mobile-chapter="featured" class="mobile-nav-item relative z-10 min-h-[50px] flex flex-col items-center justify-center gap-1 rounded-xl text-mutedStone transition-colors">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"/></svg>
+        <span class="text-[12px] font-medium leading-none">Reel</span>
+      </a>
+      <a href="#records" data-mobile-chapter="records" class="mobile-nav-item relative z-10 min-h-[50px] flex flex-col items-center justify-center gap-1 rounded-xl text-mutedStone transition-colors">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path d="M3 20l6-12 4 7 3-4 5 9H3z"/></svg>
+        <span class="text-[12px] font-medium leading-none">Impact</span>
+      </a>
+      <a href="#experience" data-mobile-chapter="experience" class="mobile-nav-item relative z-10 min-h-[50px] flex flex-col items-center justify-center gap-1 rounded-xl text-mutedStone transition-colors">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+        <span class="text-[12px] font-medium leading-none">Journey</span>
+      </a>
+      <a href="#work" data-mobile-chapter="work" class="mobile-nav-item relative z-10 min-h-[50px] flex flex-col items-center justify-center gap-1 rounded-xl text-mutedStone transition-colors">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+        <span class="text-[12px] font-medium leading-none">Films</span>
+      </a>
+      <a href="#contact" data-mobile-chapter="contact" class="mobile-nav-item relative z-10 min-h-[50px] flex flex-col items-center justify-center gap-1 rounded-xl text-mutedStone transition-colors">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <span class="text-[12px] font-medium leading-none">Contact</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- =========================================================================
+       MAIN EDITORIAL FLOW
+       ========================================================================= -->
+  <main class="relative z-10">
+
+    <!-- =======================================================================
+         CHAPTER 01: APPLE-STYLE HERO -> FLAGSHIP CINEMA FRAME MORPH STAGE
+         ======================================================================= -->
+    <div id="hero-morph-stage" class="hero-morph-stage is-sticky-ready">
+      <div id="hero" class="absolute top-0 left-0 w-full h-1 pointer-events-none"></div>
+      <div id="featured" class="absolute bottom-[98vh] left-0 w-full h-1 pointer-events-none"></div>
+
+      <div class="hero-sticky-viewport relative w-full overflow-hidden">
+
+        <!-- Full-Bleed Atmospheric Hero Backdrop that Morphs into Flagship Cinema Frame -->
+        <div id="hero-backdrop-wrap" class="absolute inset-0 pointer-events-none z-0">
+          <div class="anamorphic-flare absolute top-[32%] left-1/2 -translate-x-1/2 w-[86vw] h-[36vh] pointer-events-none"></div>
+
+          <div id="hero-cinema-frame" class="relative w-full h-full overflow-hidden will-change-transform bg-obsidian">
+            <div class="poster-fallback">
+              <span class="text-xs font-medium tracking-[0.2em] uppercase text-amberGold">Adventures Overland · Brand Film</span>
+              <span class="font-display-heavy text-2xl sm:text-4xl text-ivory mt-2">Not Your Usual Road Trip</span>
+            </div>
+            <img id="hero-cinema-img" src="https://i.ytimg.com/vi/QtRsya8VozM/maxresdefault.jpg" alt="Adventures Overland — Expedition Cinematography" class="relative z-[1] w-full h-full object-cover ken-burns opacity-55 will-change-transform" onload="checkYtThumb(this, 'QtRsya8VozM')" onerror="fallbackYtThumb(this, 'QtRsya8VozM')" />
+            <!-- Directional Cinema Scrims for WCAG AA/AAA Text Contrast -->
+            <div id="hero-scrim-left" class="absolute inset-0 z-[2]" style="background: linear-gradient(96deg, rgba(11,10,9,0.96) 0%, rgba(11,10,9,0.84) 46%, rgba(18,14,10,0.40) 100%);"></div>
+            <div class="absolute inset-0 z-[2]" style="background: linear-gradient(180deg, rgba(11,10,9,0.58) 0%, rgba(11,10,9,0.14) 44%, rgba(11,10,9,0.97) 100%);"></div>
+          </div>
+        </div>
+
+        <!-- STATE A: MASKED OPTICAL FOCUS-PULL HERO -->
+        <div id="hero-content-layer" class="relative z-20 w-full max-w-[1280px] mx-auto px-5 sm:px-8 lg:px-12 lg:pr-24 pt-24 sm:pt-28 pb-12 lg:py-24 will-change-transform">
+          <div class="max-w-4xl space-y-6">
+
+            <div class="hero-stagger hero-stagger-1 inline-flex items-center gap-3 text-xs sm:text-[13px] font-medium tracking-[0.18em] uppercase text-amberGold">
+              <span class="w-8 h-[1.5px] bg-gradient-to-r from-amberGold to-copper inline-block rounded-full"></span>
+              ADVENTURE · AUTOMOTIVE · EXPEDITION FILMMAKER
+            </div>
+
+            <!-- Mont Heavy Masked Cinema Headline with Optical Focus-Pull + Golden Light Sweep -->
+            <h1 class="font-display-heavy text-[46px] sm:text-[68px] lg:text-[88px] text-ivory">
+              <span class="hero-mask-line"><span class="hero-mask-inner">Stories from</span></span>
+              <span class="hero-mask-line"><span class="hero-mask-inner">the <span class="gold-sweep-word">wild.</span></span></span>
+            </h1>
+
+            <!-- Spacious Poppins Light Lead Copy -->
+            <p class="hero-stagger hero-stagger-2 lead-light text-[18px] sm:text-[20px] lg:text-[21px] max-w-[58ch]">
+              Senior filmmaker, cinematographer, and video editor crafting director-grade stories where machines, people, and extreme landscapes meet — from 18,000 ft Himalayan passes and 4×4 overland convoys to flagship brand films.
+            </p>
+
+            <!-- Horizontal Swipeable Craft Pills on Mobile / Clean Wrap on Desktop -->
+            <div class="hero-stagger hero-stagger-3 flex sm:flex-wrap gap-2.5 overflow-x-auto no-scrollbar snap-x py-1">
+              <span class="snap-start shrink-0 px-4 py-1.5 rounded-full bg-basalt/85 border border-ivory/14 text-[13px] text-warmStone">4×4 Overlanding</span>
+              <span class="snap-start shrink-0 px-4 py-1.5 rounded-full bg-basalt/85 border border-ivory/14 text-[13px] text-warmStone">Automotive Cinema</span>
+              <span class="snap-start shrink-0 px-4 py-1.5 rounded-full bg-basalt/85 border border-ivory/14 text-[13px] text-warmStone">Himalayan Expeditions</span>
+              <span class="snap-start shrink-0 px-4 py-1.5 rounded-full bg-basalt/85 border border-ivory/14 text-[13px] text-warmStone">DaVinci Color Grading</span>
+              <span class="snap-start shrink-0 px-4 py-1.5 rounded-full bg-amberGold/12 border border-amberGold/45 text-[13px] font-medium text-amberGold">AI Visual Pipelines</span>
+            </div>
+
+            <!-- Primary CTA Row -->
+            <div class="hero-stagger hero-stagger-4 flex flex-wrap items-center gap-3.5 pt-2">
+              <button type="button" onclick="scrollToChapter('featured')" class="font-display-bold px-7 py-3.5 rounded-full bg-amberGold hover:bg-ivory text-obsidian text-xs sm:text-sm tracking-[0.04em] uppercase transition-colors shadow-amberGlow inline-flex items-center gap-2.5 min-h-[48px]">
+                <span>Watch Flagship Film</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path d="M12 5v14m0 0l-6-6m6 6l6-6"/></svg>
+              </button>
+              <a href="#contact" data-chapter-jump="contact" class="px-6 py-3.5 rounded-full bg-basalt/85 hover:bg-stonePanel border border-ivory/18 hover:border-amberGold text-ivory text-sm font-medium transition-colors inline-flex items-center gap-2 min-h-[48px]">
+                Commission a Film <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Compact Hero Telemetry Strip (Odometer Preview on First Paint) -->
+          <div class="hero-stagger hero-stagger-4 grid grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-4 mt-10 lg:mt-14">
+            <div class="kpi-card cinema-card rounded-2xl p-4 sm:p-5 overflow-hidden">
+              <div class="kpi-sheen-layer"></div>
+              <div class="font-display-heavy text-2xl sm:text-3xl text-amberGold" data-odometer="8+">8+</div>
+              <div class="text-[13px] text-mutedStone mt-1">Years Experience</div>
+            </div>
+            <div class="kpi-card cinema-card rounded-2xl p-4 sm:p-5 overflow-hidden">
+              <div class="kpi-sheen-layer"></div>
+              <div class="font-display-heavy text-2xl sm:text-3xl text-ivory" data-odometer="100M+">100M+</div>
+              <div class="text-[13px] text-mutedStone mt-1">Cross-Platform Views</div>
+            </div>
+            <div class="kpi-card cinema-card rounded-2xl p-4 sm:p-5 overflow-hidden">
+              <div class="kpi-sheen-layer"></div>
+              <div class="font-display-heavy text-2xl sm:text-3xl text-ivory" data-odometer="18,000 ft">18,000 ft</div>
+              <div class="text-[13px] text-mutedStone mt-1">Umling La Altitude</div>
+            </div>
+            <div class="kpi-card cinema-card rounded-2xl p-4 sm:p-5 overflow-hidden">
+              <div class="kpi-sheen-layer"></div>
+              <div class="font-display-heavy text-2xl sm:text-3xl text-himalayanSand" data-odometer="-20°C">-20°C</div>
+              <div class="text-[13px] text-mutedStone mt-1">Extreme Himalayan Shoots</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- STATE B: FLAGSHIP BRAND FILM SHOWCASE (MORPHS IN SEAMLESSLY ON SCROLL) -->
+        <div id="flagship-content-layer" class="flagship-morph-overlay relative z-20 w-full will-change-transform">
+          <div class="w-full max-w-[1280px] mx-auto px-5 sm:px-8 lg:px-12 lg:pr-24 py-14 lg:py-24">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+
+              <div class="lg:col-span-5 space-y-5">
+                <div class="inline-flex items-center gap-3 text-xs sm:text-[13px] font-medium tracking-[0.18em] uppercase text-amberGold tabular-ui">
+                  <span class="w-7 h-[1.5px] bg-amberGold inline-block rounded-full"></span>
+                  01 / FLAGSHIP BRAND FILM
+                </div>
+                <h2 class="heading-reveal font-display-heavy text-3xl sm:text-5xl text-ivory">
+                  <span class="section-mask-wrap"><span class="section-mask-line">Not Your Usual</span></span>
+                  <span class="section-mask-wrap"><span class="section-mask-line text-himalayanSand">Road Trip.</span></span>
+                </h2>
+                <p class="lead-light text-[17px] sm:text-[19px] max-w-[46ch]">
+                  Signature brand film for <strong class="font-medium text-ivory">Adventures Overland</strong> — uniting convoy automotive motion, grand overland landscapes, and human storytelling for luxury showcases and CXO premieres.
+                </p>
+                <div class="flex flex-wrap items-center gap-3 pt-1">
+                  <button type="button" onclick="openFlipTheater(document.getElementById('flagship-flip-source'), 'QtRsya8VozM', 'Not Your Usual Road Trip | A Film by Adventures Overland', 'Adventures Overland · Flagship Brand Film · Expedition Filmmaker & Editor', 'https://www.youtube.com/watch?v=QtRsya8VozM')" class="font-display-bold px-6 py-3.5 rounded-full bg-amberGold hover:bg-ivory text-obsidian text-xs sm:text-sm tracking-[0.04em] uppercase transition-colors shadow-amberGlow min-h-[46px] inline-flex items-center gap-2">
+                    <span>Play Cinema Cut</span>
+                    <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"/></svg>
+                  </button>
+                  <a href="https://www.youtube.com/watch?v=QtRsya8VozM" target="_blank" rel="noopener noreferrer" class="px-5 py-3.5 rounded-full bg-basalt/85 hover:bg-stonePanel border border-ivory/16 hover:border-amberGold text-ivory text-xs sm:text-sm font-medium transition-colors min-h-[46px] inline-flex items-center">
+                    YouTube ↗
+                  </a>
+                </div>
+              </div>
+
+              <!-- Right: Framed 16:9 Screening Card (FLIP Lightbox Source) -->
+              <div class="lg:col-span-7 relative">
+                <div class="anamorphic-flare absolute -inset-6 pointer-events-none opacity-75"></div>
+                <div class="cinema-card rounded-3xl overflow-hidden border-amberGold/35">
+                  <div id="flagship-flip-source" data-cursor-pill="WATCH FILM" onclick="openFlipTheater(this, 'QtRsya8VozM', 'Not Your Usual Road Trip | A Film by Adventures Overland', 'Adventures Overland · Flagship Brand Film · Expedition Filmmaker & Editor', 'https://www.youtube.com/watch?v=QtRsya8VozM')" class="relative aspect-video bg-obsidian cursor-pointer group overflow-hidden">
+                    <div class="poster-fallback">
+                      <span class="text-xs font-medium tracking-[0.18em] uppercase text-amberGold">Adventures Overland</span>
+                      <span class="font-display-bold text-2xl text-ivory mt-1">Not Your Usual Road Trip</span>
+                    </div>
+                    <img src="https://i.ytimg.com/vi/QtRsya8VozM/maxresdefault.jpg" alt="Not Your Usual Road Trip — Adventures Overland Brand Film" class="parallax-img relative z-[1] w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" onload="checkYtThumb(this, 'QtRsya8VozM')" onerror="fallbackYtThumb(this, 'QtRsya8VozM')" />
+                    <div class="absolute inset-0 z-[2]" style="background: linear-gradient(180deg, rgba(11,10,9,0.30) 0%, rgba(11,10,9,0.08) 45%, rgba(11,10,9,0.92) 100%);"></div>
+
+                    <span class="absolute top-4 right-4 z-[3] px-3.5 py-1.5 rounded-full bg-obsidian/78 backdrop-blur-md border border-amberGold/45 text-xs font-medium text-amberGold">
+                      Adventures Overland · Brand Film
+                    </span>
+
+                    <div class="absolute inset-0 z-[3] flex items-center justify-center">
+                      <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-ivory/15 backdrop-blur-xl border border-ivory/60 group-hover:bg-amberGold group-hover:border-amberGold group-hover:text-obsidian text-ivory flex items-center justify-center transition-all duration-300 shadow-[0_0_0_12px_rgba(224,162,84,0.12)] group-hover:scale-105">
+                        <svg class="w-6 h-6 sm:w-7 sm:h-7 ml-1 fill-current" viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"/></svg>
+                      </div>
+                    </div>
+
+                    <div class="absolute bottom-4 sm:bottom-6 left-5 sm:left-7 right-5 sm:right-7 z-[3] flex flex-wrap items-end justify-between gap-2">
+                      <div>
+                        <div class="text-xs font-medium text-amberGold uppercase tracking-[0.14em]">Featured Current Work</div>
+                        <h3 class="font-display-bold text-xl sm:text-2xl text-ivory mt-0.5">Not Your Usual Road Trip</h3>
+                      </div>
+                      <span class="px-3 py-1 rounded-full bg-obsidian/75 backdrop-blur-md border border-ivory/15 text-xs font-medium text-himalayanSand">4K Widescreen</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- =======================================================================
+         VELOCITY-REACTIVE CINEMA MARQUEE RIBBON
+         ======================================================================= -->
+    <div id="marquee-ribbon" class="relative border-y border-amberGold/20 bg-basalt/65 backdrop-blur-md py-4 sm:py-5 overflow-hidden select-none" aria-hidden="true">
+      <div id="marquee-track" class="flex items-center whitespace-nowrap will-change-transform">
+        <div class="marquee-segment flex items-center gap-8 pr-8 font-display-bold text-xs sm:text-sm tracking-[0.16em] uppercase text-himalayanSand/85">
+          <span>4×4 OFF-ROAD</span><span class="text-amberGold">·</span>
+          <span>AUTOMOTIVE</span><span class="text-amberGold">·</span>
+          <span>EXPEDITIONS</span><span class="text-amberGold">·</span>
+          <span>HIMALAYAS</span><span class="text-amberGold">·</span>
+          <span>CINEMATOGRAPHY</span><span class="text-amberGold">·</span>
+          <span>DAVINCI RESOLVE</span><span class="text-amberGold">·</span>
+          <span>AI WORKFLOWS</span><span class="text-amberGold">·</span>
+        </div>
+        <div class="marquee-segment flex items-center gap-8 pr-8 font-display-bold text-xs sm:text-sm tracking-[0.16em] uppercase text-himalayanSand/85">
+          <span>4×4 OFF-ROAD</span><span class="text-amberGold">·</span>
+          <span>AUTOMOTIVE</span><span class="text-amberGold">·</span>
+          <span>EXPEDITIONS</span><span class="text-amberGold">·</span>
+          <span>HIMALAYAS</span><span class="text-amberGold">·</span>
+          <span>CINEMATOGRAPHY</span><span class="text-amberGold">·</span>
+          <span>DAVINCI RESOLVE</span><span class="text-amberGold">·</span>
+          <span>AI WORKFLOWS</span><span class="text-amberGold">·</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- =======================================================================
+         CHAPTER 02: IMPACT NUMBERS (6 ODOMETER KPIS) & WORLD-RECORD EXPEDITION
+         ======================================================================= -->
+    <section id="records" class="relative py-24 lg:py-32">
+      <div class="max-w-[1280px] mx-auto px-5 sm:px-8 lg:px-12 lg:pr-24 space-y-14">
+
+        <!-- Section Header with Masked Reveal & Inline Animated Numbers -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-end">
+          <div class="lg:col-span-5 space-y-3">
+            <div class="inline-flex items-center gap-3 text-xs sm:text-[13px] font-medium tracking-[0.18em] uppercase text-amberGold tabular-ui">
+              <span class="w-7 h-[1.5px] bg-amberGold inline-block rounded-full"></span>
+              02 / IMPACT &amp; WORLD RECORD
+            </div>
+            <h2 class="heading-reveal font-display-heavy text-3xl sm:text-5xl text-ivory">
+              <span class="section-mask-wrap"><span class="section-mask-line">Measured in</span></span>
+              <span class="section-mask-wrap"><span class="section-mask-line text-himalayanSand">Altitude &amp; Scale.</span></span>
+            </h2>
+          </div>
+
+          <div class="lg:col-span-7 space-y-4 unfold-card">
+            <p class="lead-light text-[17px] sm:text-[19px] max-w-[62ch]">
+              Documented WanderOn's <strong class="font-medium text-ivory">Limca Book of Records &amp; India Book of Records</strong> convoy — <span class="inline-stat" data-inline-count="100" data-inline-suffix=" bikes">100 bikes</span> and <span class="inline-stat" data-inline-count="115" data-inline-suffix=" riders">115 riders</span> ascending to <span class="inline-stat" data-inline-count="18000" data-inline-comma="true" data-inline-suffix=" ft">18,000 ft</span> at Umling La in sub-zero thin air.
+            </p>
+            <div class="flex flex-wrap gap-2.5">
+              <span class="px-3.5 py-1.5 rounded-full bg-basalt/90 border border-amberGold/45 text-[13px] font-medium text-amberGold">Limca Book of Records</span>
+              <span class="px-3.5 py-1.5 rounded-full bg-basalt/90 border border-ivory/15 text-[13px] text-warmStone">India Book of Records</span>
+              <span class="px-3.5 py-1.5 rounded-full bg-basalt/90 border border-ivory/15 text-[13px] text-himalayanSand tabular-ui">World's Highest Motorable Pass</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6-Card Apple-Style Vertical Digit-Slot Odometer KPI Grid -->
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-4 sm:gap-5">
+          <div class="kpi-card unfold-card cinema-card rounded-2xl p-6 sm:p-7 overflow-hidden">
+            <div class="kpi-sheen-layer"></div>
+            <div class="text-xs font-medium text-himalayanSand uppercase tracking-[0.14em]">Tenure</div>
+            <div class="font-display-heavy text-3xl sm:text-5xl text-amberGold mt-2" data-odometer="8+">8+</div>
+            <div class="text-sm text-mutedStone mt-2">Years Filmmaking Experience</div>
+          </div>
+
+          <div class="kpi-card unfold-card cinema-card rounded-2xl p-6 sm:p-7 overflow-hidden">
+            <div class="kpi-sheen-layer"></div>
+            <div class="text-xs font-medium text-himalayanSand uppercase tracking-[0.14em]">Digital Reach</div>
+            <div class="font-display-heavy text-3xl sm:text-5xl text-ivory mt-2" data-odometer="100M+">100M+</div>
+            <div class="text-sm text-mutedStone mt-2">Cumulative Views Across Platforms</div>
+          </div>
+
+          <div class="kpi-card unfold-card cinema-card rounded-2xl p-6 sm:p-7 overflow-hidden">
+            <div class="kpi-sheen-layer"></div>
+            <div class="text-xs font-medium text-himalayanSand uppercase tracking-[0.14em]">Peak Elevation</div>
+            <div class="font-display-heavy text-3xl sm:text-5xl text-ivory mt-2" data-odometer="18,000 ft">18,000 ft</div>
+            <div class="text-sm text-mutedStone mt-2">Highest Shoot Altitude (Umling La)</div>
+          </div>
+
+          <div class="kpi-card unfold-card cinema-card rounded-2xl p-6 sm:p-7 overflow-hidden">
+            <div class="kpi-sheen-layer"></div>
+            <div class="text-xs font-medium text-himalayanSand uppercase tracking-[0.14em]">Field Conditions</div>
+            <div class="font-display-heavy text-3xl sm:text-5xl text-himalayanSand mt-2" data-odometer="-20°C">-20°C</div>
+            <div class="text-sm text-mutedStone mt-2">Extreme Himalayan Conditions</div>
+          </div>
+
+          <div class="kpi-card unfold-card cinema-card rounded-2xl p-6 sm:p-7 overflow-hidden">
+            <div class="kpi-sheen-layer"></div>
+            <div class="text-xs font-medium text-himalayanSand uppercase tracking-[0.14em]">Record Convoy</div>
+            <div class="font-display-heavy text-3xl sm:text-5xl text-ivory mt-2" data-odometer="100 / 115">100 / 115</div>
+            <div class="text-sm text-mutedStone mt-2">World Record Convoy (Bikes / Riders)</div>
+          </div>
+
+          <div class="kpi-card unfold-card cinema-card rounded-2xl p-6 sm:p-7 overflow-hidden">
+            <div class="kpi-sheen-layer"></div>
+            <div class="text-xs font-medium text-himalayanSand uppercase tracking-[0.14em]">Certifications</div>
+            <div class="font-display-heavy text-3xl sm:text-5xl text-amberGold mt-2" data-odometer="2">2</div>
+            <div class="text-sm text-mutedStone mt-2">National World Records (Limca &amp; IBR)</div>
+          </div>
+        </div>
+
+        <!-- Two Featured World-Record Expedition Films -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-7">
+
+          <!-- Film 1 -->
+          <article class="unfold-card cinema-card rounded-3xl overflow-hidden flex flex-col">
+            <div data-cursor-pill="WATCH FILM" onclick="openFlipTheater(this, 'ABLyjiHFfw0', 'India Book of Records — Umling La', 'WanderOn Experiences · 100 Bikes, 115 Riders Largest Convoy', 'https://www.youtube.com/watch?v=ABLyjiHFfw0')" class="relative aspect-video bg-obsidian cursor-pointer group overflow-hidden">
+              <div class="poster-fallback">
+                <span class="text-xs font-medium tracking-[0.18em] uppercase text-amberGold">World Record Film</span>
+                <span class="font-display-bold text-xl text-ivory mt-1">India Book of Records — Umling La</span>
+              </div>
+              <img src="https://i.ytimg.com/vi/ABLyjiHFfw0/maxresdefault.jpg" alt="India Book of Records — Umling La 100 Bikes Convoy" class="parallax-img relative z-[1] w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" onload="checkYtThumb(this, 'ABLyjiHFfw0')" onerror="fallbackYtThumb(this, 'ABLyjiHFfw0')" />
+              <div class="absolute inset-0 z-[2]" style="background: linear-gradient(180deg, rgba(11,10,9,0.28) 0%, transparent 45%, rgba(11,10,9,0.90) 100%);"></div>
+
+              <span class="absolute top-4 right-4 z-[3] px-3.5 py-1 rounded-full bg-obsidian/80 backdrop-blur-md border border-amberGold/50 text-xs font-medium text-amberGold">
+                India Book of Records
+              </span>
+
+              <div class="absolute bottom-4 left-5 z-[3] w-12 h-12 rounded-full bg-ivory/15 backdrop-blur-lg border border-ivory/60 group-hover:bg-amberGold group-hover:border-amberGold group-hover:text-obsidian text-ivory flex items-center justify-center transition-all duration-300">
+                <svg class="w-4 h-4 ml-0.5 fill-current" viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"/></svg>
+              </div>
+            </div>
+
+            <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between gap-5">
+              <div>
+                <div class="text-xs font-medium text-amberGold uppercase tracking-[0.14em] tabular-ui">Expedition Film · 01</div>
+                <h3 class="font-display-bold text-xl sm:text-2xl text-ivory mt-1.5">India Book of Records — Umling La</h3>
+                <p class="text-[15px] text-mutedStone mt-2.5 leading-relaxed">
+                  Lead cinematography and edit documenting <span class="inline-stat" data-inline-count="100" data-inline-suffix=" bikes">100 bikes</span> and <span class="inline-stat" data-inline-count="115" data-inline-suffix=" riders">115 riders</span> achieving the largest organized convoy to Umling La.
+                </p>
+              </div>
+              <div class="flex items-center justify-between pt-4 border-t border-ivory/10 text-[13px] font-medium">
+                <button type="button" onclick="openFlipTheater(this.closest('article').querySelector('[data-cursor-pill]'), 'ABLyjiHFfw0', 'India Book of Records — Umling La', 'WanderOn Experiences · 100 Bikes, 115 Riders Largest Convoy', 'https://www.youtube.com/watch?v=ABLyjiHFfw0')" class="text-amberGold hover:text-ivory transition-colors min-h-[42px] inline-flex items-center gap-1.5">
+                  Watch in Theater <span aria-hidden="true">▶</span>
+                </button>
+                <a href="https://www.youtube.com/watch?v=ABLyjiHFfw0" target="_blank" rel="noopener noreferrer" class="text-mutedStone hover:text-ivory transition-colors min-h-[42px] inline-flex items-center">
+                  YouTube ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Film 2 -->
+          <article class="unfold-card cinema-card rounded-3xl overflow-hidden flex flex-col">
+            <div data-cursor-pill="WATCH FILM" onclick="openFlipTheater(this, 's9UUUIWncdQ', 'Umling La — Ride of a Lifetime', 'WanderOn Experiences · High-Altitude 18,000 ft Expedition Film', 'https://www.youtube.com/watch?v=s9UUUIWncdQ&t=265s', 265)" class="relative aspect-video bg-obsidian cursor-pointer group overflow-hidden">
+              <div class="poster-fallback">
+                <span class="text-xs font-medium tracking-[0.18em] uppercase text-amberGold">18,000 ft Expedition</span>
+                <span class="font-display-bold text-xl text-ivory mt-1">Umling La — Ride of a Lifetime</span>
+              </div>
+              <img src="https://i.ytimg.com/vi/s9UUUIWncdQ/maxresdefault.jpg" alt="Umling La — Ride of a Lifetime 18,000 ft Expedition Film" class="parallax-img relative z-[1] w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" onload="checkYtThumb(this, 's9UUUIWncdQ')" onerror="fallbackYtThumb(this, 's9UUUIWncdQ')" />
+              <div class="absolute inset-0 z-[2]" style="background: linear-gradient(180deg, rgba(11,10,9,0.28) 0%, transparent 45%, rgba(11,10,9,0.90) 100%);"></div>
+
+              <span class="absolute top-4 right-4 z-[3] px-3.5 py-1 rounded-full bg-obsidian/80 backdrop-blur-md border border-amberGold/50 text-xs font-medium text-amberGold tabular-ui">
+                Umling La · 18,000 ft
+              </span>
+
+              <div class="absolute bottom-4 left-5 z-[3] w-12 h-12 rounded-full bg-ivory/15 backdrop-blur-lg border border-ivory/60 group-hover:bg-amberGold group-hover:border-amberGold group-hover:text-obsidian text-ivory flex items-center justify-center transition-all duration-300">
+                <svg class="w-4 h-4 ml-0.5 fill-current" viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"/></svg>
+              </div>
+            </div>
+
+            <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between gap-5">
+              <div>
+                <div class="text-xs font-medium text-amberGold uppercase tracking-[0.14em] tabular-ui">Expedition Film · 02</div>
+                <h3 class="font-display-bold text-xl sm:text-2xl text-ivory mt-1.5">Umling La — Ride of a Lifetime</h3>
+                <p class="text-[15px] text-mutedStone mt-2.5 leading-relaxed">
+                  High-altitude Himalayan documentary capturing raw endurance, convoy tracking, and sweeping aerial visuals across <span class="inline-stat" data-inline-count="18000" data-inline-comma="true" data-inline-suffix=" ft">18,000 ft</span> mountain terrain.
+                </p>
+              </div>
+              <div class="flex items-center justify-between pt-4 border-t border-ivory/10 text-[13px] font-medium">
+                <button type="button" onclick="openFlipTheater(this.closest('article').querySelector('[data-cursor-pill]'), 's9UUUIWncdQ', 'Umling La — Ride of a Lifetime', 'WanderOn Experiences · High-Altitude 18,000 ft Expedition Film', 'https://www.youtube.com/watch?v=s9UUUIWncdQ&t=265s', 265)" class="text-amberGold hover:text-ivory transition-colors min-h-[42px] inline-flex items-center gap-1.5">
+                  Watch in Theater <span aria-hidden="true">▶</span>
+                </button>
+                <a href="https://www.youtube.com/watch?v=s9UUUIWncdQ&t=265s" target="_blank" rel="noopener noreferrer" class="text-mutedStone hover:text-ivory transition-colors min-h-[42px] inline-flex items-center">
+                  YouTube ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         CHAPTER 03: APPLE SCROLL-SCRUBBED WORD-BY-WORD MANIFESTO & 5-STAGE PIPELINE
+         ======================================================================= -->
+    <section id="approach" class="relative border-t border-ivory/10 py-24 lg:py-36">
+      <div class="max-w-[1280px] mx-auto px-5 sm:px-8 lg:px-12 lg:pr-24 space-y-14">
+
+        <!-- Section Header -->
+        <div class="space-y-3">
+          <div class="inline-flex items-center gap-3 text-xs sm:text-[13px] font-medium tracking-[0.18em] uppercase text-amberGold tabular-ui">
+            <span class="w-7 h-[1.5px] bg-amberGold inline-block rounded-full"></span>
+            03 / DIRECTOR'S STATEMENT &amp; VISUAL PIPELINE
+          </div>
+          <h2 class="heading-reveal font-display-heavy text-3xl sm:text-5xl text-ivory">
+            <span class="section-mask-wrap"><span class="section-mask-line">Chase the</span></span>
+            <span class="section-mask-wrap"><span class="section-mask-line text-himalayanSand">right frame.</span></span>
+          </h2>
+        </div>
+
+        <!-- Apple-Style Scroll-Scrubbed Word-by-Word Manifesto -->
+        <div id="manifesto-stage" class="relative py-4 sm:py-8">
+          <p id="manifesto-text" class="font-display-bold text-[24px] sm:text-[34px] lg:text-[42px] leading-[1.32] tracking-[-0.02em] max-w-[34ch] m-0" aria-label="I work across the complete visual process — developing the story, planning the shoot, getting into the field, capturing the movement, and taking the footage through edit, color, sound, and final delivery. My strongest ground is where automotive energy, off-road adventure, and natural landscapes meet.">
+            <!-- Populated word-by-word via JS for ProMotion scroll scrubbing -->
+          </p>
+        </div>
+
+        <!-- Interactive 5-Stage Visual Pipeline with Spring-Sliding Amber Pill -->
+        <div class="unfold-card cinema-card rounded-3xl p-5 sm:p-8 space-y-6">
+          <div class="overflow-x-auto no-scrollbar pb-1">
+            <div id="approach-steps-bar" class="relative inline-flex items-center p-1.5 rounded-2xl bg-obsidian/92 border border-ivory/12 text-[13px] font-medium whitespace-nowrap" role="tablist" aria-label="5-Stage Visual Pipeline">
+              <div id="approach-pill" class="morph-pill absolute top-1.5 bottom-1.5 left-0 rounded-xl bg-amberGold shadow-amberGlow pointer-events-none z-0"></div>
+              <button type="button" data-approach-idx="0" class="approach-btn relative z-10 px-4 py-2.5 rounded-xl text-obsidian transition-colors min-h-[44px] tabular-ui">01 Story &amp; Concept</button>
+              <button type="button" data-approach-idx="1" class="approach-btn relative z-10 px-4 py-2.5 rounded-xl text-mutedStone hover:text-ivory transition-colors min-h-[44px] tabular-ui">02 Remote Field Prep</button>
+              <button type="button" data-approach-idx="2" class="approach-btn relative z-10 px-4 py-2.5 rounded-xl text-mutedStone hover:text-ivory transition-colors min-h-[44px] tabular-ui">03 Expedition Cinematography</button>
+              <button type="button" data-approach-idx="3" class="approach-btn relative z-10 px-4 py-2.5 rounded-xl text-mutedStone hover:text-ivory transition-colors min-h-[44px] tabular-ui">04 Edit, Color &amp; Sound</button>
+              <button type="button" data-approach-idx="4" class="approach-btn relative z-10 px-4 py-2.5 rounded-xl text-mutedStone hover:text-ivory transition-colors min-h-[44px] tabular-ui">05 AI &amp; Final Delivery</button>
+            </div>
+          </div>
+
+          <div id="approach-detail-box" class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center pt-2 transition-opacity duration-300">
+            <div class="md:col-span-2">
+              <div id="approach-big-num" class="font-display-heavy text-5xl sm:text-6xl text-transparent bg-clip-text bg-gradient-to-br from-amberGold to-copper tabular-ui leading-none">01</div>
+            </div>
+            <div class="md:col-span-6 space-y-2">
+              <h3 id="approach-title" class="font-display-bold text-2xl sm:text-3xl text-ivory">Story &amp; Concept</h3>
+              <p id="approach-desc" class="text-[15px] sm:text-base text-warmStone leading-relaxed max-w-[54ch]">
+                Developing narrative arcs, visual treatments, shot lists, and emotional pacing before engines start — aligning every sequence to brand storytelling.
+              </p>
+            </div>
+            <div class="md:col-span-4 flex flex-wrap gap-2 md:justify-end" id="approach-tags">
+              <span class="px-3.5 py-1.5 rounded-full bg-obsidian border border-ivory/14 text-xs text-himalayanSand">Narrative Arc</span>
+              <span class="px-3.5 py-1.5 rounded-full bg-obsidian border border-ivory/14 text-xs text-himalayanSand">Shot Lists</span>
+              <span class="px-3.5 py-1.5 rounded-full bg-obsidian border border-ivory/14 text-xs text-himalayanSand">Visual Direction</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         CHAPTER 04: CAREER TIMELINE (SCROLL-DRAWN GOLDEN SPINE + 6 ROLES)
+         ======================================================================= -->
+    <section id="experience" class="relative border-t border-ivory/10 py-24 lg:py-32">
+      <div class="max-w-[1280px] mx-auto px-5 sm:px-8 lg:px-12 lg:pr-24 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
+
+        <!-- Sticky Left Header & Spring Filter Pills -->
+        <div class="lg:col-span-4">
+          <div class="lg:sticky lg:top-28 space-y-5">
+            <div class="inline-flex items-center gap-3 text-xs sm:text-[13px] font-medium tracking-[0.18em] uppercase text-amberGold tabular-ui">
+              <span class="w-7 h-[1.5px] bg-amberGold inline-block rounded-full"></span>
+              04 / CAREER TIMELINE
+            </div>
+            <h2 class="heading-reveal font-display-heavy text-3xl sm:text-5xl text-ivory">
+              <span class="section-mask-wrap"><span class="section-mask-line">Forged in</span></span>
+              <span class="section-mask-wrap"><span class="section-mask-line text-himalayanSand">the field.</span></span>
+            </h2>
+            <p class="lead-light text-base sm:text-[17px] max-w-[36ch] unfold-card">
+              8+ years directing overland documentaries, viral travel campaigns, motorcycle launch films, and luxury heritage sports coverage.
+            </p>
+
+            <!-- Morphing Filter Bar -->
+            <div class="pt-1 overflow-x-auto no-scrollbar unfold-card">
+              <div id="exp-filter-bar" class="relative inline-flex items-center p-1.5 rounded-2xl bg-basalt/95 border border-ivory/12 text-[13px] font-medium whitespace-nowrap" role="tablist" aria-label="Filter Experience Roles">
+                <div id="exp-filter-pill" class="morph-pill absolute top-1.5 bottom-1.5 left-0 rounded-xl bg-amberGold shadow-amberGlow pointer-events-none z-0"></div>
+                <button type="button" data-exp-filter="all" class="exp-filter-btn relative z-10 px-3.5 py-2 rounded-xl text-obsidian transition-colors min-h-[40px]">All</button>
+                <button type="button" data-exp-filter="expedition" class="exp-filter-btn relative z-10 px-3.5 py-2 rounded-xl text-mutedStone hover:text-ivory transition-colors min-h-[40px]">Expedition</button>
+                <button type="button" data-exp-filter="commercial" class="exp-filter-btn relative z-10 px-3.5 py-2 rounded-xl text-mutedStone hover:text-ivory transition-colors min-h-[40px]">Commercial &amp; Brand</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Scroll-Drawn Golden Spine + 6 Expandable Role Cards -->
+        <div id="timeline-container" class="lg:col-span-8 relative pl-6 sm:pl-10">
+          <div class="absolute left-[7px] sm:left-[11px] top-3 bottom-3 w-[2px] bg-ivory/10 rounded-full pointer-events-none"></div>
+          <div id="timeline-golden-spine" class="absolute left-[7px] sm:left-[11px] top-3 bottom-3 w-[2px] bg-gradient-to-b from-amberGold via-copper to-himalayanSand rounded-full origin-top pointer-events-none" style="transform: scaleY(0);"></div>
+
+          <div class="space-y-5">
+
+            <!-- Role 1: Adventures Overland -->
+            <article class="role-card is-expanded unfold-card relative cinema-card rounded-2xl" data-exp-group="expedition">
+              <span class="absolute -left-[25px] sm:-left-[37px] top-8 w-3.5 h-3.5 rounded-full bg-amberGold ring-4 ring-obsidian shadow-amberGlow"></span>
+              <button type="button" onclick="toggleRoleAccordion(this.closest('.role-card'))" class="w-full text-left p-6 sm:p-7 flex items-start justify-between gap-4 focus:outline-none">
+                <div class="space-y-1.5">
+                  <div class="flex flex-wrap items-center gap-2.5 text-[13px] tabular-ui">
+                    <span class="font-medium text-amberGold">Feb 2026 – Present</span>
+                    <span class="text-ivory/25">·</span>
+                    <span class="text-mutedStone">New Delhi / Gurugram</span>
+                    <span class="px-2.5 py-0.5 rounded-full bg-amberGold/15 border border-amberGold/45 text-xs font-medium text-amberGold">Current</span>
+                  </div>
+                  <h3 class="font-display-bold text-xl sm:text-2xl text-ivory">Adventures Overland</h3>
+                  <div class="text-sm font-medium text-himalayanSand">Expedition Filmmaker &amp; Video Editor</div>
+                </div>
+                <span class="role-chevron w-10 h-10 rounded-full border border-ivory/15 bg-obsidian/80 flex items-center justify-center text-amberGold shrink-0 mt-1">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+                </span>
+              </button>
+              <div class="role-accordion-body">
+                <div class="role-accordion-inner px-6 sm:px-7 pb-7">
+                  <ul class="space-y-3 pt-4 border-t border-ivory/10 text-[15px] sm:text-base text-warmStone leading-relaxed max-w-[66ch]">
+                    <li class="flex gap-3"><span class="text-amberGold shrink-0">✦</span><span>Direct, shoot, and edit flagship brand films premiered at <strong class="font-medium text-ivory">luxury brand showcases and CXO forums</strong>, plus the <em class="not-italic font-medium text-ivory">"Road to London"</em> <span class="inline-stat" data-inline-count="10" data-inline-suffix=" years">10 years</span> milestone retrospective feature.</span></li>
+                    <li class="flex gap-3"><span class="text-amberGold shrink-0">✦</span><span>Lead on-ground automotive, aerial drone, and exterior/interior POV cinematography for domestic and international overlanding convoys.</span></li>
+                    <li class="flex gap-3"><span class="text-amberGold shrink-0">✦</span><span>Manage full post-production across <strong class="font-medium text-ivory">DaVinci Resolve Studio &amp; Adobe Premiere Pro</strong> covering color grading, sound design, motion graphics, YouTube long-form, promos, and Instagram Reels.</span></li>
+                    <li class="flex gap-3"><span class="text-amberGold shrink-0">✦</span><span>Oversee remote multi-day field logistics including camera rigs, drone operations, off-grid power redundancy, and redundant multi-drive data backups.</span></li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <!-- Role 2: WanderOn Experiences Pvt. Ltd. -->
+            <article class="role-card is-expanded unfold-card relative cinema-card rounded-2xl" data-exp-group="expedition">
+              <span class="absolute -left-[25px] sm:-left-[37px] top-8 w-3.5 h-3.5 rounded-full bg-amberGold ring-4 ring-obsidian"></span>
+              <button type="button" onclick="toggleRoleAccordion(this.closest('.role-card'))" class="w-full text-left p-6 sm:p-7 flex items-start justify-between gap-4 focus:outline-none">
+                <div class="space-y-1.5">
+                  <div class="flex flex-wrap items-center gap-2.5 text-[13px] tabular-ui">
+                    <span class="font-medium text-himalayanSand">Jul 2023 – Feb 2026</span>
+                    <span class="text-ivory/25">·</span>
+                    <span class="text-mutedStone">Gurugram</span>
+                    <span class="px-2.5 py-0.5 rounded-full bg-obsidian border border-ivory/16 text-xs font-medium text-ivory">100M+ Views</span>
+                  </div>
+                  <h3 class="font-display-bold text-xl sm:text-2xl text-ivory">WanderOn Experiences Pvt. Ltd.</h3>
+                  <div class="text-sm font-medium text-amberGold">Senior Filmmaker &amp; Editor</div>
+                </div>
+                <span class="role-chevron w-10 h-10 rounded-full border border-ivory/15 bg-obsidian/80 flex items-center justify-center text-amberGold shrink-0 mt-1">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+                </span>
+              </button>
+              <div class="role-accordion-body">
+                <div class="role-accordion-inner px-6 sm:px-7 pb-7">
+                  <ul class="space-y-3 pt-4 border-t border-ivory/10 text-[15px] sm:text-base text-warmStone leading-relaxed max-w-[66ch]">
+                    <li class="flex gap-3"><span class="text-amberGold shrink-0">✦</span><span>Directed and filmed high-impact travel cinema across mountains, rainforests, beaches, and deserts, crossing <span class="inline-stat" data-inline-count="100" data-inline-suffix="M+">100M+</span> cumulative views across digital platforms.</span></li>
+                    <li class="flex gap-3"><span class="text-amberGold shrink-0">✦</span><span>Filmed extreme-condition automotive and biking expeditions in sub-zero Himalayan passes and high-humidity tropical zones.</span></li>
+                    <li class="flex gap-3"><span class="text-amberGold shrink-0">✦</span><span>Lead cinematographer &amp; editor for the <strong class="font-medium text-ivory">Limca &amp; India Book of Records</strong> Umling La convoy (<span class="inline-stat" data-inline-count="100" data-inline-suffix=" bikes">100 bikes</span>, <span class="inline-stat" data-inline-count="115" data-inline-suffix=" riders">115 riders</span> at <span class="inline-stat" data-inline-count="18000" data-inline-comma="true" data-inline-suffix=" ft">18,000 ft</span>).</span></li>
+                    <li class="flex gap-3"><span class="text-amberGold shrink-0">✦</span><span>Directed narrative commercial ads (<em class="not-italic font-medium text-ivory">A Heist Gone Wrong</em>, <em class="not-italic font-medium text-ivory">Man and Mystery</em>) and planned/shot <strong class="font-medium text-ivory">Scene Kya Hai</strong>, India's first travel podcast.</span></li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <!-- Role 3: La Polo International -->
+            <article class="role-card unfold-card relative cinema-card rounded-2xl" data-exp-group="commercial">
+              <span class="absolute -left-[25px] sm:-left-[37px] top-8 w-3.5 h-3.5 rounded-full bg-himalayanSand/80 ring-4 ring-obsidian"></span>
+              <button type="button" onclick="toggleRoleAccordion(this.closest('.role-card'))" class="w-full text-left p-6 sm:p-7 flex items-start justify-between gap-4 focus:outline-none">
+                <div class="space-y-1.5">
+                  <div class="flex flex-wrap items-center gap-2.5 text-[13px] tabular-ui">
+                    <span class="font-medium text-himalayanSand">Oct 2021 – Nov 2022</span>
+                    <span class="text-ivory/25">·</span>
+                    <span class="text-mutedStone">New Delhi</span>
+                  </div>
+                  <h3 class="font-display-bold text-xl sm:text-2xl text-ivory">La Polo International</h3>
+                  <div class="text-sm font-medium text-mutedStone">Photographer &amp; Cinematographer</div>
+                </div>
+                <span class="role-chevron w-10 h-10 rounded-full border border-ivory/15 bg-obsidian/80 flex items-center justify-center text-amberGold shrink-0 mt-1">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+                </span>
+              </button>
+              <div class="role-accordion-body">
+                <div class="role-accordion-inner px-6 sm:px-7 pb-7">
+                  <p class="pt-4 border-t border-ivory/10 text-[15px] sm:text-base text-warmStone leading-relaxed max-w-[66ch]">
+                    Worked closely with the <strong class="font-medium text-ivory">Indian Polo Association</strong> and the <strong class="font-medium text-ivory">Indian Army (61st Cavalry Regiment)</strong> covering the Indian Polo sports season across editorial photography and tournament highlight cinematography.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <!-- Role 4: GoSocial.io (Hapramp Studios) -->
+            <article class="role-card unfold-card relative cinema-card rounded-2xl" data-exp-group="commercial">
+              <span class="absolute -left-[25px] sm:-left-[37px] top-8 w-3.5 h-3.5 rounded-full bg-himalayanSand/80 ring-4 ring-obsidian"></span>
+              <button type="button" onclick="toggleRoleAccordion(this.closest('.role-card'))" class="w-full text-left p-6 sm:p-7 flex items-start justify-between gap-4 focus:outline-none">
+                <div class="space-y-1.5">
+                  <div class="flex flex-wrap items-center gap-2.5 text-[13px] tabular-ui">
+                    <span class="font-medium text-himalayanSand">Mar 2021 – Mar 2022</span>
+                    <span class="text-ivory/25">·</span>
+                    <span class="text-mutedStone">Gurugram</span>
+                  </div>
+                  <h3 class="font-display-bold text-xl sm:text-2xl text-ivory">GoSocial.io (Hapramp Studios)</h3>
+                  <div class="text-sm font-medium text-mutedStone">Freelance Content Creator</div>
+                </div>
+                <span class="role-chevron w-10 h-10 rounded-full border border-ivory/15 bg-obsidian/80 flex items-center justify-center text-amberGold shrink-0 mt-1">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+                </span>
+              </button>
+              <div class="role-accordion-body">
+                <div class="role-accordion-inner px-6 sm:px-7 pb-7">
+                  <p class="pt-4 border-t border-ivory/10 text-[15px] sm:text-base text-warmStone leading-relaxed max-w-[66ch]">
+                    Scripted, filmed, and edited structured <strong class="font-medium text-ivory">photography &amp; filmmaking tutorials</strong> alongside cinematic travel content for creator communities.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <!-- Role 5: Nykaa Men & Skechers India -->
+            <article class="role-card unfold-card relative cinema-card rounded-2xl" data-exp-group="commercial">
+              <span class="absolute -left-[25px] sm:-left-[37px] top-8 w-3.5 h-3.5 rounded-full bg-himalayanSand/80 ring-4 ring-obsidian"></span>
+              <button type="button" onclick="toggleRoleAccordion(this.closest('.role-card'))" class="w-full text-left p-6 sm:p-7 flex items-start justify-between gap-4 focus:outline-none">
+                <div class="space-y-1.5">
+                  <div class="flex flex-wrap items-center gap-2.5 text-[13px] tabular-ui">
+                    <span class="font-medium text-himalayanSand">Apr 2021 – May 2021</span>
+                    <span class="text-ivory/25">·</span>
+                    <span class="text-mutedStone">India</span>
+                  </div>
+                  <h3 class="font-display-bold text-xl sm:text-2xl text-ivory">Nykaa Men &amp; Skechers India</h3>
+                  <div class="text-sm font-medium text-mutedStone">Cinematographer &amp; Content Creator</div>
+                </div>
+                <span class="role-chevron w-10 h-10 rounded-full border border-ivory/15 bg-obsidian/80 flex items-center justify-center text-amberGold shrink-0 mt-1">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+                </span>
+              </button>
+              <div class="role-accordion-body">
+                <div class="role-accordion-inner px-6 sm:px-7 pb-7">
+                  <p class="pt-4 border-t border-ivory/10 text-[15px] sm:text-base text-warmStone leading-relaxed max-w-[66ch]">
+                    Shot commercial product videos for <strong class="font-medium text-ivory">Skechers sandals</strong> and <strong class="font-medium text-ivory">Nykaa Men grooming products</strong>, alongside catalogue campaign coverage for the Nykaa Men Republic Day shoot.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <!-- Role 6: Royal Enfield (Eicher Motors) -->
+            <article class="role-card unfold-card relative cinema-card rounded-2xl" data-exp-group="expedition">
+              <span class="absolute -left-[25px] sm:-left-[37px] top-8 w-3.5 h-3.5 rounded-full bg-copper ring-4 ring-obsidian"></span>
+              <button type="button" onclick="toggleRoleAccordion(this.closest('.role-card'))" class="w-full text-left p-6 sm:p-7 flex items-start justify-between gap-4 focus:outline-none">
+                <div class="space-y-1.5">
+                  <div class="flex flex-wrap items-center gap-2.5 text-[13px] tabular-ui">
+                    <span class="font-medium text-himalayanSand">Jan 2021 – Mar 2021</span>
+                    <span class="text-ivory/25">·</span>
+                    <span class="text-mutedStone">Gurugram</span>
+                  </div>
+                  <h3 class="font-display-bold text-xl sm:text-2xl text-ivory">Royal Enfield (Eicher Motors)</h3>
+                  <div class="text-sm font-medium text-mutedStone">Content Creator – Cinematography</div>
+                </div>
+                <span class="role-chevron w-10 h-10 rounded-full border border-ivory/15 bg-obsidian/80 flex items-center justify-center text-amberGold shrink-0 mt-1">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+                </span>
+              </button>
+              <div class="role-accordion-body">
+                <div class="role-accordion-inner px-6 sm:px-7 pb-7">
+                  <p class="pt-4 border-t border-ivory/10 text-[15px] sm:text-base text-warmStone leading-relaxed max-w-[66ch]">
+                    Filmed the <strong class="font-medium text-ivory">Royal Enfield Meteor 350cc</strong> launch teaser, executed studio cinematography for the <strong class="font-medium text-ivory">RE 350</strong>, and supported camera production on the <strong class="font-medium text-ivory">Interceptor 650cc</strong>.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         CHAPTER 05: COMMERCIAL ADS, PODCAST & ARCHIVE GRID (6 CARDS + FLIP)
+         ======================================================================= -->
+    <section id="work" class="relative border-t border-ivory/10 py-24 lg:py-32">
+      <div class="max-w-[1280px] mx-auto px-5 sm:px-8 lg:px-12 lg:pr-24 space-y-12">
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end">
+          <div class="lg:col-span-5 space-y-3">
+            <div class="inline-flex items-center gap-3 text-xs sm:text-[13px] font-medium tracking-[0.18em] uppercase text-amberGold tabular-ui">
+              <span class="w-7 h-[1.5px] bg-amberGold inline-block rounded-full"></span>
+              05 / SCREENING ROOM &amp; VAULT
+            </div>
+            <h2 class="heading-reveal font-display-heavy text-3xl sm:text-5xl text-ivory">
+              <span class="section-mask-wrap"><span class="section-mask-line">Commercials,</span></span>
+              <span class="section-mask-wrap"><span class="section-mask-line text-himalayanSand">Podcast &amp; Archive.</span></span>
+            </h2>
+          </div>
+          <div class="lg:col-span-7 unfold-card">
+            <p class="lead-light text-[17px] sm:text-[19px] max-w-[58ch]">
+              Narrative travel ads, milestone brand films, India's first travel podcast, automotive Instagram reels, and curated production archives.
+            </p>
+          </div>
+        </div>
+
+        <!-- 6-Card Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          <!-- Card 1: A Heist Gone Wrong -->
+          <article class="unfold-card cinema-card rounded-3xl overflow-hidden flex flex-col">
+            <div data-cursor-pill="WATCH FILM" onclick="openFlipTheater(this, 'LG-vRsQapRw', 'A Heist Gone Wrong', 'WanderOn · Commercial Ad · Cinematographer & Editor', 'https://www.youtube.com/watch?v=LG-vRsQapRw')" class="relative aspect-video bg-obsidian cursor-pointer group overflow-hidden">
+              <div class="poster-fallback">
+                <span class="text-xs font-medium tracking-[0.16em] uppercase text-amberGold">Commercial Ad · 01</span>
+                <span class="font-display-bold text-lg text-ivory mt-1">A Heist Gone Wrong</span>
+              </div>
+              <img src="https://i.ytimg.com/vi/LG-vRsQapRw/maxresdefault.jpg" alt="A Heist Gone Wrong — WanderOn Commercial Ad" class="parallax-img relative z-[1] w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" onload="checkYtThumb(this, 'LG-vRsQapRw')" onerror="fallbackYtThumb(this, 'LG-vRsQapRw')" />
+              <div class="absolute inset-0 z-[2]" style="background: linear-gradient(180deg, transparent 36%, rgba(11,10,9,0.92) 100%);"></div>
+              <div class="absolute bottom-3.5 left-4 z-[3] w-11 h-11 rounded-full bg-ivory/15 backdrop-blur-md border border-ivory/55 group-hover:bg-amberGold group-hover:border-amberGold group-hover:text-obsidian text-ivory flex items-center justify-center transition-all">
+                <svg class="w-4 h-4 ml-0.5 fill-current" viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"/></svg>
+              </div>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between gap-4">
+              <div>
+                <span class="text-xs font-medium text-amberGold uppercase tracking-[0.14em]">WanderOn Commercial Ad · 01</span>
+                <h3 class="font-display-bold text-xl text-ivory mt-1.5">A Heist Gone Wrong</h3>
+                <p class="text-[15px] text-mutedStone mt-2 leading-relaxed">Narrative-driven travel commercial blending sharp comic rhythm with high-energy visuals.</p>
+              </div>
+              <div class="flex items-center justify-between pt-3.5 border-t border-ivory/10 text-[13px] font-medium">
+                <button type="button" onclick="openFlipTheater(this.closest('article').querySelector('[data-cursor-pill]'), 'LG-vRsQapRw', 'A Heist Gone Wrong', 'WanderOn · Commercial Ad · Cinematographer & Editor', 'https://www.youtube.com/watch?v=LG-vRsQapRw')" class="text-amberGold hover:text-ivory transition-colors">Watch Film ▶</button>
+                <a href="https://www.youtube.com/watch?v=LG-vRsQapRw" target="_blank" rel="noopener noreferrer" class="text-mutedStone hover:text-ivory transition-colors">YouTube ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Man and Mystery -->
+          <article class="unfold-card cinema-card rounded-3xl overflow-hidden flex flex-col">
+            <div data-cursor-pill="WATCH FILM" onclick="openFlipTheater(this, 'tdwhi5ZFXnY', 'Man and Mystery', 'WanderOn · Commercial Ad · Cinematographer & Editor', 'https://www.youtube.com/watch?v=tdwhi5ZFXnY')" class="relative aspect-video bg-obsidian cursor-pointer group overflow-hidden">
+              <div class="poster-fallback">
+                <span class="text-xs font-medium tracking-[0.16em] uppercase text-amberGold">Commercial Ad · 02</span>
+                <span class="font-display-bold text-lg text-ivory mt-1">Man and Mystery</span>
+              </div>
+              <img src="https://i.ytimg.com/vi/tdwhi5ZFXnY/maxresdefault.jpg" alt="Man and Mystery — WanderOn Commercial Ad" class="parallax-img relative z-[1] w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" onload="checkYtThumb(this, 'tdwhi5ZFXnY')" onerror="fallbackYtThumb(this, 'tdwhi5ZFXnY')" />
+              <div class="absolute inset-0 z-[2]" style="background: linear-gradient(180deg, transparent 36%, rgba(11,10,9,0.92) 100%);"></div>
+              <div class="absolute bottom-3.5 left-4 z-[3] w-11 h-11 rounded-full bg-ivory/15 backdrop-blur-md border border-ivory/55 group-hover:bg-amberGold group-hover:border-amberGold group-hover:text-obsidian text-ivory flex items-center justify-center transition-all">
+                <svg class="w-4 h-4 ml-0.5 fill-current" viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"/></svg>
+              </div>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between gap-4">
+              <div>
+                <span class="text-xs font-medium text-amberGold uppercase tracking-[0.14em]">WanderOn Commercial Ad · 02</span>
+                <h3 class="font-display-bold text-xl text-ivory mt-1.5">Man and Mystery</h3>
+                <p class="text-[15px] text-mutedStone mt-2 leading-relaxed">Commercial destination campaign engineered for strong hook retention and bookings.</p>
+              </div>
+              <div class="flex items-center justify-between pt-3.5 border-t border-ivory/10 text-[13px] font-medium">
+                <button type="button" onclick="openFlipTheater(this.closest('article').querySelector('[data-cursor-pill]'), 'tdwhi5ZFXnY', 'Man and Mystery', 'WanderOn · Commercial Ad · Cinematographer & Editor', 'https://www.youtube.com/watch?v=tdwhi5ZFXnY')" class="text-amberGold hover:text-ivory transition-colors">Watch Film ▶</button>
+                <a href="https://www.youtube.com/watch?v=tdwhi5ZFXnY" target="_blank" rel="noopener noreferrer" class="text-mutedStone hover:text-ivory transition-colors">YouTube ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: WanderOn Funding Video -->
+          <article class="unfold-card cinema-card rounded-3xl overflow-hidden flex flex-col">
+            <div data-cursor-pill="WATCH FILM" onclick="openFlipTheater(this, 'oY5kz4zB-qA', 'WanderOn Funding Video', 'Campaign Film · Cinematographer & Editor', 'https://www.youtube.com/watch?v=oY5kz4zB-qA')" class="relative aspect-video bg-obsidian cursor-pointer group overflow-hidden">
+              <div class="poster-fallback">
+                <span class="text-xs font-medium tracking-[0.16em] uppercase text-amberGold">Campaign Film</span>
+                <span class="font-display-bold text-lg text-ivory mt-1">WanderOn Funding Video</span>
+              </div>
+              <img src="https://i.ytimg.com/vi/oY5kz4zB-qA/maxresdefault.jpg" alt="WanderOn Funding Video — Campaign Film" class="parallax-img relative z-[1] w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" onload="checkYtThumb(this, 'oY5kz4zB-qA')" onerror="fallbackYtThumb(this, 'oY5kz4zB-qA')" />
+              <div class="absolute inset-0 z-[2]" style="background: linear-gradient(180deg, transparent 36%, rgba(11,10,9,0.92) 100%);"></div>
+              <div class="absolute bottom-3.5 left-4 z-[3] w-11 h-11 rounded-full bg-ivory/15 backdrop-blur-md border border-ivory/55 group-hover:bg-amberGold group-hover:border-amberGold group-hover:text-obsidian text-ivory flex items-center justify-center transition-all">
+                <svg class="w-4 h-4 ml-0.5 fill-current" viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"/></svg>
+              </div>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between gap-4">
+              <div>
+                <span class="text-xs font-medium text-amberGold uppercase tracking-[0.14em]">Campaign Film · 03</span>
+                <h3 class="font-display-bold text-xl text-ivory mt-1.5">WanderOn Funding Video</h3>
+                <p class="text-[15px] text-mutedStone mt-2 leading-relaxed">High-energy milestone brand film celebrating community growth and expedition scale.</p>
+              </div>
+              <div class="flex items-center justify-between pt-3.5 border-t border-ivory/10 text-[13px] font-medium">
+                <button type="button" onclick="openFlipTheater(this.closest('article').querySelector('[data-cursor-pill]'), 'oY5kz4zB-qA', 'WanderOn Funding Video', 'Campaign Film · Cinematographer & Editor', 'https://www.youtube.com/watch?v=oY5kz4zB-qA')" class="text-amberGold hover:text-ivory transition-colors">Watch Film ▶</button>
+                <a href="https://www.youtube.com/watch?v=oY5kz4zB-qA" target="_blank" rel="noopener noreferrer" class="text-mutedStone hover:text-ivory transition-colors">YouTube ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4: Scene Kya Hai Podcast -->
+          <a href="https://youtube.com/playlist?list=PLg14gDI3rsgaDPV_NdVXbgiQujP1yDbV1&si=ZZC06W12xUfJEy4O" target="_blank" rel="noopener noreferrer" data-cursor-pill="EXPLORE" class="unfold-card cinema-card rounded-3xl overflow-hidden flex flex-col group hover:-translate-y-1.5">
+            <div class="relative aspect-video overflow-hidden p-6 flex flex-col justify-between" style="background: radial-gradient(circle at 80% 18%, rgba(224, 162, 84, 0.34), rgba(25, 20, 16, 0.96) 62%, #0B0A09 100%);">
+              <div class="flex items-center justify-between">
+                <span class="px-3 py-1 rounded-full bg-obsidian/70 border border-amberGold/45 text-xs font-medium text-amberGold">Original Series</span>
+                <svg class="w-6 h-6 text-himalayanSand" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
+              </div>
+              <div>
+                <div class="text-xs font-medium tracking-[0.18em] uppercase text-himalayanSand">India's First Travel Podcast</div>
+                <div class="font-display-heavy text-2xl sm:text-3xl text-ivory mt-1 group-hover:text-amberGold transition-colors">SCENE KYA HAI</div>
+              </div>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between gap-4">
+              <div>
+                <h3 class="font-display-bold text-xl text-ivory">Scene Kya Hai — Full Playlist</h3>
+                <p class="text-[15px] text-mutedStone mt-2 leading-relaxed">Multi-camera studio &amp; location cinematography blending experiential travel stories with cinema lighting.</p>
+              </div>
+              <div class="flex items-center justify-between pt-3.5 border-t border-ivory/10 text-[13px] font-medium text-amberGold group-hover:text-ivory transition-colors">
+                <span>Open YouTube Playlist</span>
+                <span class="text-base">↗</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Card 5: @zoomxshutter Instagram -->
+          <a href="https://www.instagram.com/zoomxshutter/?hl=en" target="_blank" rel="noopener noreferrer" data-cursor-pill="EXPLORE" class="unfold-card cinema-card rounded-3xl overflow-hidden flex flex-col group hover:-translate-y-1.5">
+            <div class="relative aspect-video overflow-hidden p-6 flex flex-col justify-between" style="background: radial-gradient(circle at 22% 24%, rgba(198, 114, 66, 0.36), rgba(22, 18, 15, 0.96) 62%, #0B0A09 100%);">
+              <div class="flex items-center justify-between">
+                <span class="px-3 py-1 rounded-full bg-obsidian/70 border border-himalayanSand/40 text-xs font-medium text-himalayanSand">Instagram Feed</span>
+                <svg class="w-6 h-6 text-amberGold" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+              </div>
+              <div>
+                <div class="text-xs font-medium tracking-[0.18em] uppercase text-himalayanSand">Reels · Automotive · Stills</div>
+                <div class="font-display-heavy text-2xl sm:text-3xl text-ivory mt-1 group-hover:text-amberGold transition-colors">@ZOOMXSHUTTER</div>
+              </div>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between gap-4">
+              <div>
+                <h3 class="font-display-bold text-xl text-ivory">@zoomxshutter</h3>
+                <p class="text-[15px] text-mutedStone mt-2 leading-relaxed">Latest automotive reels, 4×4 photography, behind-the-scenes expedition frames, and short-form edits.</p>
+              </div>
+              <div class="flex items-center justify-between pt-3.5 border-t border-ivory/10 text-[13px] font-medium text-amberGold group-hover:text-ivory transition-colors">
+                <span>View on Instagram</span>
+                <span class="text-base">↗</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Card 6: Older Work — Google Drive Archive -->
+          <a href="https://drive.google.com/drive/folders/1RePBE3mLhY_jnR7juSAl4626yRaO7bEI?usp=sharing" target="_blank" rel="noopener noreferrer" data-cursor-pill="EXPLORE" class="unfold-card cinema-card rounded-3xl overflow-hidden flex flex-col group hover:-translate-y-1.5">
+            <div class="relative aspect-video overflow-hidden p-6 flex flex-col justify-between" style="background: radial-gradient(circle at 75% 75%, rgba(215, 194, 160, 0.25), rgba(20, 18, 16, 0.96) 62%, #0B0A09 100%);">
+              <div class="flex items-center justify-between">
+                <span class="px-3 py-1 rounded-full bg-obsidian/70 border border-ivory/20 text-xs font-medium text-warmStone">Curated Vault</span>
+                <svg class="w-6 h-6 text-himalayanSand" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+              </div>
+              <div>
+                <div class="text-xs font-medium tracking-[0.18em] uppercase text-himalayanSand">Commercial · Fashion · Motorcycle</div>
+                <div class="font-display-heavy text-2xl sm:text-3xl text-ivory mt-1 group-hover:text-amberGold transition-colors">DRIVE ARCHIVE</div>
+              </div>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between gap-4">
+              <div>
+                <h3 class="font-display-bold text-xl text-ivory">Older Work — Google Drive Archive</h3>
+                <p class="text-[15px] text-mutedStone mt-2 leading-relaxed">Earlier commercial productions, fashion catalogues, motorcycle shoots, and archived work samples.</p>
+              </div>
+              <div class="flex items-center justify-between pt-3.5 border-t border-ivory/10 text-[13px] font-medium text-amberGold group-hover:text-ivory transition-colors">
+                <span>Open Drive Folder</span>
+                <span class="text-base">↗</span>
+              </div>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         CHAPTER 06: CAPABILITIES, SOFTWARE & AI STACK (MORPHING SPRING TABS)
+         ======================================================================= -->
+    <section id="capabilities" class="relative border-t border-ivory/10 py-24 lg:py-32">
+      <div class="max-w-[1280px] mx-auto px-5 sm:px-8 lg:px-12 lg:pr-24 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
+
+        <!-- Sticky Left Header -->
+        <div class="lg:col-span-4">
+          <div class="lg:sticky lg:top-28 space-y-5">
+            <div class="inline-flex items-center gap-3 text-xs sm:text-[13px] font-medium tracking-[0.18em] uppercase text-amberGold tabular-ui">
+              <span class="w-7 h-[1.5px] bg-amberGold inline-block rounded-full"></span>
+              06 / CAPABILITIES &amp; AI STACK
+            </div>
+            <h2 class="heading-reveal font-display-heavy text-3xl sm:text-5xl text-ivory">
+              <span class="section-mask-wrap"><span class="section-mask-line">Machines.</span></span>
+              <span class="section-mask-wrap"><span class="section-mask-line">Mountains.</span></span>
+              <span class="section-mask-wrap"><span class="section-mask-line text-amberGold">Motion.</span></span>
+            </h2>
+            <p class="lead-light text-base sm:text-[17px] max-w-[36ch] unfold-card">
+              Full-pipeline execution uniting rugged field production, DaVinci color grading, generative AI tools, and expedition camera systems.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right: 3 Morphing Spring Tabs -->
+        <div class="lg:col-span-8 space-y-6">
+          <div class="unfold-card overflow-x-auto no-scrollbar pb-1">
+            <div id="craft-tabs" class="relative inline-flex items-center p-1.5 rounded-2xl bg-basalt/95 border border-ivory/14 text-[13px] font-medium whitespace-nowrap" role="tablist" aria-label="Capabilities, Software and Field Systems">
+              <div id="craft-tab-pill" class="morph-pill absolute top-1.5 bottom-1.5 left-0 rounded-xl bg-amberGold shadow-amberGlow pointer-events-none z-0"></div>
+              <button type="button" data-craft-tab="cap" class="craft-tab-btn relative z-10 px-4 sm:px-5 py-2.5 rounded-xl text-obsidian transition-colors min-h-[44px]">Core Capabilities</button>
+              <button type="button" data-craft-tab="post" class="craft-tab-btn relative z-10 px-4 sm:px-5 py-2.5 rounded-xl text-mutedStone hover:text-ivory transition-colors min-h-[44px]">Editing, Color &amp; AI Stack</button>
+              <button type="button" data-craft-tab="gear" class="craft-tab-btn relative z-10 px-4 sm:px-5 py-2.5 rounded-xl text-mutedStone hover:text-ivory transition-colors min-h-[44px]">Camera &amp; Field Systems</button>
+            </div>
+          </div>
+
+          <div id="craft-stage" class="morph-tab-stage">
+
+            <!-- TAB 1: CORE CAPABILITIES -->
+            <div id="craft-panel-cap" class="morph-tab-panel panel-active grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="cinema-card rounded-2xl p-6">
+                <div class="text-xs font-medium text-amberGold uppercase tracking-[0.14em] tabular-ui">01 · Automotive</div>
+                <h3 class="font-display-bold text-lg sm:text-xl text-ivory mt-2">Automotive &amp; Overlanding</h3>
+                <p class="text-[15px] text-mutedStone mt-2 leading-relaxed">Vehicle tracking shots, convoy choreography, POV rigging, and off-road 4×4 &amp; motorcycle cinema.</p>
+              </div>
+              <div class="cinema-card rounded-2xl p-6">
+                <div class="text-xs font-medium text-amberGold uppercase tracking-[0.14em] tabular-ui">02 · Extreme Terrain</div>
+                <h3 class="font-display-bold text-lg sm:text-xl text-ivory mt-2">Expedition Filmmaking</h3>
+                <p class="text-[15px] text-mutedStone mt-2 leading-relaxed">Self-reliant production across sub-zero Himalayan passes (-20°C), desert heat, and monsoon terrains.</p>
+              </div>
+              <div class="cinema-card rounded-2xl p-6">
+                <div class="text-xs font-medium text-amberGold uppercase tracking-[0.14em] tabular-ui">03 · Visual Direction</div>
+                <h3 class="font-display-bold text-lg sm:text-xl text-ivory mt-2">Cinematography</h3>
+                <p class="text-[15px] text-mutedStone mt-2 leading-relaxed">Camera operation, composition, natural &amp; studio lighting, stabilized movement, and human documentary framing.</p>
+              </div>
+              <div class="cinema-card rounded-2xl p-6">
+                <div class="text-xs font-medium text-amberGold uppercase tracking-[0.14em] tabular-ui">04 · Finishing</div>
+                <h3 class="font-display-bold text-lg sm:text-xl text-ivory mt-2">Post-Production</h3>
+                <p class="text-[15px] text-mutedStone mt-2 leading-relaxed">Multi-camera editing, Log-to-Rec.709 color grading, automotive sound design, and custom motion graphics.</p>
+              </div>
+              <div class="cinema-card rounded-2xl p-6">
+                <div class="text-xs font-medium text-amberGold uppercase tracking-[0.14em] tabular-ui">05 · Brand Cinema</div>
+                <h3 class="font-display-bold text-lg sm:text-xl text-ivory mt-2">Commercial &amp; Branded Films</h3>
+                <p class="text-[15px] text-mutedStone mt-2 leading-relaxed">Luxury brand premieres, milestone retrospectives, product spots, and high-impact advertisements.</p>
+              </div>
+              <div class="cinema-card rounded-2xl p-6">
+                <div class="text-xs font-medium text-amberGold uppercase tracking-[0.14em] tabular-ui">06 · Digital Scale</div>
+                <h3 class="font-display-bold text-lg sm:text-xl text-ivory mt-2">Social &amp; Digital</h3>
+                <p class="text-[15px] text-mutedStone mt-2 leading-relaxed">YouTube long-form documentaries, 100M+ view Reels, video podcasts, and platform-native campaigns.</p>
+              </div>
+              <div class="cinema-card sm:col-span-2 rounded-2xl p-6">
+                <div class="text-xs font-medium text-amberGold uppercase tracking-[0.14em] tabular-ui">07 · Multi-Day Logistics</div>
+                <h3 class="font-display-bold text-lg sm:text-xl text-ivory mt-2">Field Production</h3>
+                <p class="text-[15px] text-mutedStone mt-2 leading-relaxed max-w-[64ch]">Shot planning, equipment rigging, drone compliance, off-grid power systems, and multi-terabyte data management for remote expeditions.</p>
+              </div>
+            </div>
+
+            <!-- TAB 2: EDITING, COLOR & AI STACK -->
+            <div id="craft-panel-post" class="morph-tab-panel panel-hidden space-y-5">
+              <div class="cinema-card rounded-2xl p-6 sm:p-7 space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-ivory/10 pb-3.5">
+                  <h3 class="font-display-bold text-lg sm:text-xl text-ivory">Editing, Color &amp; Motion</h3>
+                  <span class="text-xs font-medium text-amberGold uppercase tracking-[0.14em]">Cinema Finishing</span>
+                </div>
+                <div class="flex flex-wrap gap-2.5">
+                  <span class="px-4 py-2 rounded-xl bg-obsidian/90 border border-amberGold/55 text-[13px] font-medium text-amberGold">DaVinci Resolve Studio</span>
+                  <span class="px-4 py-2 rounded-xl bg-obsidian/90 border border-ivory/14 text-[13px] text-warmStone">Adobe Premiere Pro</span>
+                  <span class="px-4 py-2 rounded-xl bg-obsidian/90 border border-ivory/14 text-[13px] text-warmStone">Adobe After Effects</span>
+                  <span class="px-4 py-2 rounded-xl bg-obsidian/90 border border-ivory/14 text-[13px] text-warmStone">Final Cut Pro</span>
+                  <span class="px-4 py-2 rounded-xl bg-obsidian/90 border border-ivory/14 text-[13px] text-warmStone">CapCut Pro</span>
+                </div>
+              </div>
+
+              <div class="cinema-card rounded-2xl p-6 sm:p-7 space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-ivory/10 pb-3.5">
+                  <h3 class="font-display-bold text-lg sm:text-xl text-ivory">Audio, Photography &amp; Key Art</h3>
+                  <span class="text-xs font-medium text-himalayanSand uppercase tracking-[0.14em]">Sound &amp; Stills</span>
+                </div>
+                <div class="flex flex-wrap gap-2.5">
+                  <span class="px-4 py-2 rounded-xl bg-obsidian/90 border border-ivory/14 text-[13px] text-warmStone">Adobe Audition</span>
+                  <span class="px-4 py-2 rounded-xl bg-obsidian/90 border border-ivory/14 text-[13px] text-warmStone">Adobe Lightroom</span>
+                  <span class="px-4 py-2 rounded-xl bg-obsidian/90 border border-ivory/14 text-[13px] text-warmStone">Adobe Photoshop</span>
+                </div>
+              </div>
+
+              <div class="cinema-card rounded-2xl p-6 sm:p-7 space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-ivory/10 pb-3.5">
+                  <h3 class="font-display-bold text-lg sm:text-xl text-ivory">AI Video, Image &amp; Automation Stack</h3>
+                  <span class="text-xs font-medium text-amberGold uppercase tracking-[0.14em]">Next-Gen Post</span>
+                </div>
+                <div class="flex flex-wrap gap-2.5">
+                  <span class="px-4 py-2 rounded-xl bg-obsidian/90 border border-amberGold/50 text-[13px] font-medium text-amberGold">Runway</span>
+                  <span class="px-4 py-2 rounded-xl bg-obsidian/90 border border-amberGold/50 text-[13px] font-medium text-amberGold">Kling AI</span>
+                  <span class="px-4 py-2 rounded-xl bg-obsidian/90 border border-ivory/14 text-[13px] text-warmStone">Sora</span>
+                  <span class="px-4 py-2 rounded-xl bg-obsidian/90 border border-ivory/14 text-[13px] text-warmStone">Google Veo</span>
+                  <span class="px-4 py-2 rounded-xl bg-obsidian/90 border border-ivory/14 text-[13px] text-warmStone">Higgsfield</span>
+                  <span class="px-4 py-2 rounded-xl bg-obsidian/90 border border-ivory/14 text-[13px] text-warmStone">Midjourney</span>
+                  <span class="px-4 py-2 rounded-xl bg-obsidian/90 border border-ivory/14 text-[13px] text-warmStone">Topaz Video AI</span>
+                  <span class="px-4 py-2 rounded-xl bg-obsidian/90 border border-ivory/14 text-[13px] text-warmStone">ElevenLabs</span>
+                  <span class="px-4 py-2 rounded-xl bg-obsidian/90 border border-himalayanSand/50 text-[13px] font-medium text-himalayanSand">Claude</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- TAB 3: CAMERA & FIELD SYSTEMS -->
+            <div id="craft-panel-gear" class="morph-tab-panel panel-hidden grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="cinema-card rounded-2xl p-6">
+                <span class="text-xs font-medium text-amberGold uppercase tracking-[0.14em]">Cinema Systems</span>
+                <h3 class="font-display-bold text-lg sm:text-xl text-ivory mt-2">Sony Alpha Cinema &amp; Mirrorless</h3>
+                <p class="text-[15px] text-mutedStone mt-2 leading-relaxed">Full-frame 10-bit Log camera bodies paired with fast prime and wide lenses for dusk alpine light and automotive scale.</p>
+              </div>
+              <div class="cinema-card rounded-2xl p-6">
+                <span class="text-xs font-medium text-amberGold uppercase tracking-[0.14em]">Aerial Units</span>
+                <h3 class="font-display-bold text-lg sm:text-xl text-ivory mt-2">DJI Drones</h3>
+                <p class="text-[15px] text-mutedStone mt-2 leading-relaxed">High-altitude tracking shots across mountain ridges, convoy sweeps, and overland passes up to 18,000 ft.</p>
+              </div>
+              <div class="cinema-card rounded-2xl p-6">
+                <span class="text-xs font-medium text-himalayanSand uppercase tracking-[0.14em]">Stabilized &amp; POV</span>
+                <h3 class="font-display-bold text-lg sm:text-xl text-ivory mt-2">Gimbals &amp; Vehicle/Action POV Mounts</h3>
+                <p class="text-[15px] text-mutedStone mt-2 leading-relaxed">Stabilized vehicle-to-vehicle rigs, exterior/interior 4×4 and motorcycle POV mounts, and rugged field audio kits.</p>
+              </div>
+              <div class="cinema-card rounded-2xl p-6">
+                <span class="text-xs font-medium text-himalayanSand uppercase tracking-[0.14em]">Field Resilience</span>
+                <h3 class="font-display-bold text-lg sm:text-xl text-ivory mt-2">Remote Power &amp; Multi-Drive Redundancy</h3>
+                <p class="text-[15px] text-mutedStone mt-2 leading-relaxed">Off-grid battery/power management and multi-drive on-location backups engineered for zero footage loss.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         CHAPTER 07: CLOSING CONTACT HORIZON
+         ======================================================================= -->
+    <section id="contact" class="relative border-t border-ivory/10 pt-24 pb-32 lg:py-32">
+      <div class="max-w-[1280px] mx-auto px-5 sm:px-8 lg:px-12 lg:pr-24 space-y-12">
+
+        <div class="unfold-card cinema-card relative rounded-3xl overflow-hidden p-7 sm:p-12 lg:p-16" style="background: linear-gradient(132deg, rgba(38, 26, 16, 0.95) 0%, rgba(20, 16, 13, 0.96) 52%, rgba(11, 10, 9, 0.98) 100%);">
+          <!-- Warm Sunset Horizon Glow -->
+          <div aria-hidden="true" class="pointer-events-none absolute -right-16 -top-16 w-[400px] h-[400px] rounded-full opacity-35" style="background: radial-gradient(circle, rgba(224, 162, 84, 0.46), rgba(198, 114, 66, 0.14) 55%, transparent 72%);"></div>
+
+          <!-- Architectural Watermark -->
+          <div aria-hidden="true" class="pointer-events-none select-none absolute -right-4 -bottom-8 font-display-heavy text-[130px] sm:text-[210px] lg:text-[260px] leading-none text-ivory/[0.03]">
+            4×4
+          </div>
+
+          <div class="relative z-10 max-w-3xl space-y-6">
+            <div class="inline-flex items-center gap-3 text-xs sm:text-[13px] font-medium tracking-[0.18em] uppercase text-amberGold tabular-ui">
+              <span class="w-7 h-[1.5px] bg-amberGold inline-block rounded-full"></span>
+              07 / BOOKINGS &amp; COLLABORATIONS · WORLDWIDE
+            </div>
+
+            <h2 class="heading-reveal font-display-heavy text-4xl sm:text-5xl lg:text-6xl text-ivory">
+              <span class="section-mask-wrap"><span class="section-mask-line">Got an adventure</span></span>
+              <span class="section-mask-wrap"><span class="section-mask-line">worth <span class="gold-sweep-word">filming?</span></span></span>
+            </h2>
+
+            <p class="lead-light text-[17px] sm:text-[19px] max-w-[54ch]">
+              Available for expedition documentaries, automotive &amp; overlanding brand films, commercial campaigns, and end-to-end post-production.
+            </p>
+
+            <!-- Action Row (>= 48px Touch Targets) -->
+            <div class="flex flex-wrap items-center gap-3.5 pt-2">
+              <a href="mailto:shutterxzoom@gmail.com" class="font-display-bold px-7 py-3.5 rounded-full bg-amberGold hover:bg-ivory text-obsidian text-xs sm:text-sm tracking-[0.04em] uppercase transition-colors shadow-amberGlow inline-flex items-center gap-2 min-h-[48px]">
+                <span>Get in Touch</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <button type="button" onclick="copyEmail()" class="px-6 py-3.5 rounded-full bg-obsidian/85 hover:bg-stonePanel border border-ivory/18 hover:border-amberGold text-ivory text-sm font-medium transition-colors inline-flex items-center gap-2 min-h-[48px]">
+                <svg class="w-4 h-4 text-amberGold" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                Copy Email
+              </button>
+              <a href="https://www.instagram.com/zoomxshutter/?hl=en" target="_blank" rel="noopener noreferrer" class="px-5 py-3.5 rounded-full bg-obsidian/70 hover:border-amberGold hover:text-amberGold border border-ivory/15 text-sm font-medium text-warmStone transition-colors min-h-[48px] inline-flex items-center">
+                @zoomxshutter ↗
+              </a>
+              <a href="https://drive.google.com/drive/folders/1RePBE3mLhY_jnR7juSAl4626yRaO7bEI?usp=sharing" target="_blank" rel="noopener noreferrer" class="px-5 py-3.5 rounded-full bg-obsidian/70 hover:border-amberGold hover:text-amberGold border border-ivory/15 text-sm font-medium text-warmStone transition-colors min-h-[48px] inline-flex items-center">
+                Drive Archive ↗
+              </a>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-x-4 gap-y-1.5 text-sm text-mutedStone pt-4 border-t border-ivory/10">
+              <span class="text-ivory font-medium">shutterxzoom@gmail.com</span>
+              <span class="text-ivory/25">·</span>
+              <span>1041, RK Puram-12, New Delhi, India</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Editorial Footer -->
+        <footer class="border-t border-ivory/10 pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-[13px] text-mutedStone">
+          <span>© 2026 PARTH MISHRA (ZOOMXSHUTTER) · NEW DELHI</span>
+          <span>Adventure · Automotive · Expedition Filmmaker</span>
+        </footer>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================================
+       TRUE FLIP CINEMA THEATER LIGHTBOX
+       ========================================================================= -->
+  <div id="flip-backdrop" class="fixed inset-0 z-50 bg-obsidian/92 backdrop-blur-2xl opacity-0 pointer-events-none transition-opacity duration-300" aria-hidden="true"></div>
+
+  <div id="flip-clone" class="fixed z-[55] overflow-hidden pointer-events-none hidden bg-obsidian shadow-cinema will-change-transform">
+    <img id="flip-clone-img" src="" alt="" class="w-full h-full object-cover" />
+  </div>
+
+  <div id="video-modal" class="fixed inset-0 z-[52] hidden items-center justify-center p-4 sm:p-6" role="dialog" aria-modal="true" aria-label="Cinema Video Screening">
+    <div id="video-modal-card" class="w-full max-w-4xl rounded-3xl border border-amberGold/30 bg-basalt overflow-hidden shadow-cinema flex flex-col opacity-0 transition-opacity duration-300">
+      <div class="px-5 sm:px-6 py-4 border-b border-ivory/10 flex items-center justify-between gap-4">
+        <div class="min-w-0">
+          <div class="flex items-center gap-2.5">
+            <span class="w-2 h-2 rounded-full bg-amberGold shrink-0"></span>
+            <h4 id="video-modal-title" class="font-display-bold text-base sm:text-lg text-ivory truncate">Film Screening</h4>
+          </div>
+          <p id="video-modal-meta" class="text-xs sm:text-[13px] text-mutedStone truncate mt-0.5">PARTH MISHRA (ZOOMXSHUTTER)</p>
+        </div>
+        <div class="flex items-center gap-2.5 shrink-0">
+          <a id="video-modal-link" href="#" target="_blank" rel="noopener noreferrer" class="font-display-bold px-4 py-2 rounded-full bg-amberGold hover:bg-ivory text-obsidian text-xs tracking-wide uppercase transition-colors">
+            YouTube ↗
+          </a>
+          <button type="button" onclick="closeFlipTheater()" class="w-10 h-10 rounded-full bg-obsidian hover:bg-stonePanel border border-ivory/15 text-ivory text-sm flex items-center justify-center transition-colors" aria-label="Close Video">
+            ✕
+          </button>
+        </div>
+      </div>
+
+      <div id="video-modal-target" class="relative aspect-video bg-black w-full">
+        <iframe id="video-modal-iframe" class="absolute inset-0 w-full h-full opacity-0 transition-opacity duration-300" src="" title="YouTube Cinema Player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       CHAPTER OVERVIEW GRID MODAL ('G' KEY OR TOP GRID ICON)
+       ========================================================================= -->
+  <div id="overview-modal" class="fixed inset-0 z-[58] hidden items-center justify-center p-4 sm:p-8 bg-obsidian/92 backdrop-blur-2xl" role="dialog" aria-modal="true" aria-label="Chapter Overview">
+    <div class="w-full max-w-5xl rounded-3xl border border-ivory/15 bg-basalt p-6 sm:p-8 shadow-cinema space-y-6 max-h-[88vh] overflow-y-auto">
+      <div class="flex items-center justify-between gap-4 border-b border-ivory/10 pb-4">
+        <div>
+          <div class="text-xs font-medium text-amberGold uppercase tracking-[0.16em]">Director's Deck · Press G to Toggle</div>
+          <h3 class="font-display-bold text-2xl sm:text-3xl text-ivory mt-1">Chapter Overview</h3>
+        </div>
+        <div class="flex items-center gap-2.5">
+          <button type="button" onclick="window.print()" class="px-4 py-2 rounded-full bg-obsidian hover:border-amberGold border border-ivory/15 text-xs font-medium text-ivory transition-colors">Export PDF</button>
+          <button type="button" onclick="closeOverviewModal()" class="w-10 h-10 rounded-full bg-obsidian hover:bg-stonePanel border border-ivory/15 text-ivory text-sm flex items-center justify-center transition-colors" aria-label="Close Overview">✕</button>
+        </div>
+      </div>
+      <div id="overview-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       WARM TOAST NOTIFICATION (ONE-CLICK COPY EMAIL)
+       ========================================================================= -->
+  <div id="toast-banner" class="fixed bottom-24 lg:bottom-8 left-1/2 -translate-x-1/2 z-[65] px-5 py-3 rounded-full bg-amberGold text-obsidian font-display-bold text-xs sm:text-sm shadow-amberGlow opacity-0 pointer-events-none transition-all duration-300 translate-y-2 whitespace-nowrap">
+    Email copied — shutterxzoom@gmail.com
+  </div>
+
+  <!-- =========================================================================
+       APPLE PRO-MOTION 120HZ DELTA-TIME MOTION, ODOMETER & MANIFESTO ENGINE
+       ========================================================================= -->
+  <script>
+    (function () {
+      'use strict';
+
+      /* -----------------------------------------------------------------------
+         1. PRO-MOTION DELTA-TIME MATH & ENVIRONMENT HELPERS
+         Frame-rate independent damping ensures identical physics at 60Hz,
+         120Hz Apple ProMotion (MacBook Pro / iPhone Pro), and 144Hz displays.
+         ----------------------------------------------------------------------- */
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const isDesktopSmooth = () => window.matchMedia('(pointer: fine)').matches && window.innerWidth >= 900;
+      const isStickyHeroReady = () => !prefersReducedMotion && window.innerWidth >= 960 && window.innerHeight >= 720;
+
+      const rootEl = document.documentElement;
+
+      function clamp(v, min, max) { return Math.max(min, Math.min(max, v)); }
+      function lerp(a, b, t) { return a + (b - a) * t; }
+      function damp(current, target, lambda, dt) {
+        return lerp(current, target, 1 - Math.exp(-lambda * dt));
+      }
+      function maxScrollableY() {
+        return Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      }
+
+      function lerpRGB(c1, c2, t) {
+        return `rgb(${Math.round(lerp(c1[0], c2[0], t))}, ${Math.round(lerp(c1[1], c2[1], t))}, ${Math.round(lerp(c1[2], c2[2], t))})`;
+      }
+      function lerpRGBA(c1, c2, t, alpha) {
+        return `rgba(${Math.round(lerp(c1[0], c2[0], t))}, ${Math.round(lerp(c1[1], c2[1], t))}, ${Math.round(lerp(c1[2], c2[2], t))}, ${alpha})`;
+      }
+
+      /* -----------------------------------------------------------------------
+         2. CONTINUOUS DAVINCI-STYLE FILM-GRADE COLOR INTERPOLATION
+         ----------------------------------------------------------------------- */
+      const gradeKeyframes = [
+        { stop: 0.00, bg: [11, 10, 9],  glowA: [224, 162, 84], glowB: [198, 114, 66] }, // Golden Ladakh Amber
+        { stop: 0.22, bg: [11, 15, 22], glowA: [148, 184, 218], glowB: [224, 162, 84] }, // High-Altitude Glacier Slate Dusk
+        { stop: 0.42, bg: [16, 13, 11], glowA: [214, 156, 92], glowB: [198, 114, 66] }, // Volcanic Basalt & Sand
+        { stop: 0.60, bg: [13, 12, 11], glowA: [224, 184, 120], glowB: [176, 128, 78] }, // Velvet Screening Room
+        { stop: 0.80, bg: [17, 15, 13], glowA: [224, 162, 84], glowB: [158, 132, 98] }, // Warm Stone & Gold
+        { stop: 1.00, bg: [20, 14, 10], glowA: [224, 140, 68], glowB: [198, 102, 54] }  // Campfire Sunset
+      ];
+
+      function applyScrollColorGrade(progress) {
+        let lower = gradeKeyframes[0];
+        let upper = gradeKeyframes[gradeKeyframes.length - 1];
+        for (let i = 0; i < gradeKeyframes.length - 1; i++) {
+          if (progress >= gradeKeyframes[i].stop && progress <= gradeKeyframes[i + 1].stop) {
+            lower = gradeKeyframes[i];
+            upper = gradeKeyframes[i + 1];
+            break;
+          }
+        }
+        const span = Math.max(0.0001, upper.stop - lower.stop);
+        const localT = clamp((progress - lower.stop) / span, 0, 1);
+
+        rootEl.style.setProperty('--bg-color', lerpRGB(lower.bg, upper.bg, localT));
+        rootEl.style.setProperty('--glow-a', lerpRGBA(lower.glowA, upper.glowA, localT, 0.16));
+        rootEl.style.setProperty('--glow-b', lerpRGBA(lower.glowB, upper.glowB, localT, 0.11));
+      }
+
+      /* -----------------------------------------------------------------------
+         3. CHAPTER REGISTRY & DOM REFERENCES
+         ----------------------------------------------------------------------- */
+      const chapters = [
+        { id: 'hero',         el: document.getElementById('hero'),         num: '01', label: 'Hero',       title: 'Stories from the wild',        desc: 'Senior Adventure & Automotive Filmmaker',         elev: 'LADAKH' },
+        { id: 'featured',     el: document.getElementById('featured'),     num: '02', label: 'Flagship',   title: 'Not Your Usual Road Trip',     desc: 'Adventures Overland Signature Brand Film',         elev: '4K CINEMA' },
+        { id: 'records',      el: document.getElementById('records'),      num: '03', label: 'Impact',     title: 'Measured in Altitude & Scale', desc: '6 Odometer KPIs & Umling La World Record Films',   elev: '18,000 FT' },
+        { id: 'approach',     el: document.getElementById('approach'),     num: '04', label: 'Approach',   title: 'Chase the right frame',        desc: 'Scroll-Scrubbed Manifesto & 5-Stage Pipeline',     elev: 'PROCESS' },
+        { id: 'experience',   el: document.getElementById('experience'),   num: '05', label: 'Journey',    title: 'Forged in the field',          desc: 'Adventures Overland, WanderOn, Royal Enfield...',  elev: '2021–2026' },
+        { id: 'work',         el: document.getElementById('work'),         num: '06', label: 'Films',      title: 'Commercials, Podcast & Archive', desc: 'Ads, Scene Kya Hai, @zoomxshutter & Drive',     elev: 'SCREENING' },
+        { id: 'capabilities', el: document.getElementById('capabilities'), num: '07', label: 'Craft & AI', title: 'Machines. Mountains. Motion.', desc: 'Capabilities, DaVinci + AI Stack & Field Systems', elev: 'POST + AI' },
+        { id: 'contact',      el: document.getElementById('contact'),      num: '08', label: 'Contact',    title: 'Got an adventure worth filming?', desc: 'shutterxzoom@gmail.com · New Delhi, India',    elev: 'BOOKINGS' }
+      ];
+
+      const heroStage = document.getElementById('hero-morph-stage');
+      const heroCinemaFrame = document.getElementById('hero-cinema-frame');
+      const heroScrimLeft = document.getElementById('hero-scrim-left');
+      const heroContentLayer = document.getElementById('hero-content-layer');
+      const flagshipContentLayer = document.getElementById('flagship-content-layer');
+
+      const topProgressBar = document.getElementById('top-progress-bar');
+      const ridgeBack = document.getElementById('ridge-back');
+      const ridgeMid = document.getElementById('ridge-mid');
+      const contour1 = document.getElementById('contour-1');
+      const contour2 = document.getElementById('contour-2');
+      const horizonArcs = document.getElementById('horizon-arcs');
+
+      const desktopNav = document.getElementById('desktop-nav');
+      const desktopNavPill = document.getElementById('desktop-nav-pill');
+      const desktopNavItems = Array.from(document.querySelectorAll('.desktop-nav-item'));
+
+      const mobileDock = document.getElementById('mobile-dock');
+      const mobileDockPill = document.getElementById('mobile-dock-pill');
+      const mobileNavItems = Array.from(document.querySelectorAll('.mobile-nav-item'));
+
+      const railDotsContainer = document.getElementById('rail-dots-container');
+      const railFillLine = document.getElementById('rail-fill-line');
+      const railChapterNum = document.getElementById('rail-chapter-num');
+      const railElevation = document.getElementById('rail-elevation');
+
+      const modePill = document.getElementById('mode-pill');
+      const btnModeScroll = document.getElementById('btn-mode-scroll');
+      const btnModeDeck = document.getElementById('btn-mode-deck');
+      const deckControls = document.getElementById('deck-controls');
+      const deckIndexLabel = document.getElementById('deck-index-label');
+      const deckTitleLabel = document.getElementById('deck-title-label');
+
+      const marqueeTrack = document.getElementById('marquee-track');
+      const timelineContainer = document.getElementById('timeline-container');
+      const timelineGoldenSpine = document.getElementById('timeline-golden-spine');
+      const parallaxImgs = Array.from(document.querySelectorAll('.parallax-img'));
+
+      const overviewModal = document.getElementById('overview-modal');
+      const overviewGrid = document.getElementById('overview-grid');
+
+      /* -----------------------------------------------------------------------
+         4. APPLE-STYLE SCROLL-SCRUBBED WORD-BY-WORD MANIFESTO BUILDER
+         ----------------------------------------------------------------------- */
+      const manifestoContainer = document.getElementById('manifesto-text');
+      const manifestoSegments = [
+        { text: 'I work across the ', highlight: false },
+        { text: 'complete visual process', highlight: true },
+        { text: ' — developing the story, planning the shoot, getting into the field, capturing the movement, and taking the footage through edit, color, sound, and final delivery. My strongest ground is where ', highlight: false },
+        { text: 'automotive energy,', highlight: true },
+        { text: ' ', highlight: false },
+        { text: 'off-road adventure,', highlight: true },
+        { text: ' and ', highlight: false },
+        { text: 'natural landscapes', highlight: true },
+        { text: ' meet.', highlight: false }
+      ];
+
+      const manifestoWords = [];
+      function buildManifestoWords() {
+        if (!manifestoContainer) return;
+        manifestoContainer.innerHTML = '';
+        manifestoSegments.forEach((seg) => {
+          const tokens = seg.text.trim().split(/\s+/).filter(Boolean);
+          tokens.forEach((word) => {
+            const span = document.createElement('span');
+            span.className = 'manifesto-word' + (seg.highlight ? ' is-key-phrase' : '');
+            span.textContent = word;
+            manifestoContainer.appendChild(span);
+            manifestoWords.push(span);
+          });
+        });
+      }
+
+      function updateManifestoScrub(vh) {
+        if (!manifestoContainer || manifestoWords.length === 0 || prefersReducedMotion) return;
+        const rect = manifestoContainer.getBoundingClientRect();
+        // Scrub progress from entering lower 84% of viewport until upper 22%
+        const totalTravel = vh * 0.62 + rect.height * 0.42;
+        const progress = clamp((vh * 0.84 - rect.top) / Math.max(1, totalTravel), 0, 1);
+        const total = manifestoWords.length;
+
+        for (let i = 0; i < total; i++) {
+          const wordStart = (i / total) * 0.86;
+          const wordEnd = wordStart + 0.14;
+          const localP = clamp((progress - wordStart) / (wordEnd - wordStart), 0, 1);
+          const eased = localP * localP * (3 - 2 * localP); // smoothstep
+          const op = 0.20 + eased * 0.80;
+          const ty = (1 - eased) * 4;
+          manifestoWords[i].style.opacity = op.toFixed(3);
+          manifestoWords[i].style.transform = `translate3d(0, ${ty.toFixed(2)}px, 0)`;
+        }
+      }
+
+      /* -----------------------------------------------------------------------
+         5. APPLE-STYLE VERTICAL DIGIT-SLOT ODOMETER & INLINE NUMBER COUNTERS
+         ----------------------------------------------------------------------- */
+      function buildOdometerMarkup(el) {
+        const raw = el.getAttribute('data-odometer') || el.textContent.trim();
+        el.setAttribute('aria-label', raw);
+        el.innerHTML = '';
+
+        const wrap = document.createElement('span');
+        wrap.className = 'odo-wrap';
+        wrap.setAttribute('aria-hidden', 'true');
+
+        let digitIdx = 0;
+        for (let i = 0; i < raw.length; i++) {
+          const ch = raw[i];
+          if (ch >= '0' && ch <= '9') {
+            const targetDigit = parseInt(ch, 10);
+            const slot = document.createElement('span');
+            slot.className = 'odo-slot';
+
+            const strip = document.createElement('span');
+            strip.className = 'odo-strip';
+            strip.dataset.targetDigit = String(targetDigit);
+            strip.dataset.digitIdx = String(digitIdx);
+
+            // Stack 0..9 cleanly (10 items -> each step is 10%)
+            for (let d = 0; d <= 9; d++) {
+              const cell = document.createElement('span');
+              cell.className = 'odo-digit';
+              cell.textContent = String(d);
+              strip.appendChild(cell);
+            }
+
+            // Start slightly offset so rolling into 0 or target always has tactile motion
+            const initialDigit = targetDigit === 0 ? 5 : 0;
+            strip.style.transition = 'none';
+            strip.style.transform = `translate3d(0, -${initialDigit * 10}%, 0)`;
+
+            slot.appendChild(strip);
+            wrap.appendChild(slot);
+            digitIdx++;
+          } else {
+            const st = document.createElement('span');
+            st.className = 'odo-static';
+            st.innerHTML = ch === ' ' ? '&nbsp;' : ch;
+            wrap.appendChild(st);
+          }
+        }
+        el.appendChild(wrap);
+      }
+
+      function triggerOdometer(el) {
+        if (el.dataset.odoPlayed === 'true') return;
+        el.dataset.odoPlayed = 'true';
+        const strips = el.querySelectorAll('.odo-strip');
+        let maxDelay = 0;
+
+        strips.forEach((strip, idx) => {
+          const targetDigit = parseInt(strip.dataset.targetDigit, 10);
+          const delay = idx * 85;
+          maxDelay = Math.max(maxDelay, delay);
+          const duration = 1100 + idx * 120;
+
+          requestAnimationFrame(() => {
+            strip.style.transition = `transform ${duration}ms cubic-bezier(0.16, 1, 0.3, 1) ${delay}ms`;
+            strip.style.transform = `translate3d(0, -${targetDigit * 10}%, 0)`;
+          });
+        });
+
+        const parentCard = el.closest('.kpi-card');
+        if (parentCard) {
+          setTimeout(() => {
+            parentCard.classList.add('is-odometer-done');
+          }, maxDelay + 950);
+        }
+      }
+
+      function triggerInlineStat(el) {
+        if (el.dataset.inlinePlayed === 'true') return;
+        el.dataset.inlinePlayed = 'true';
+        const target = parseInt(el.getAttribute('data-inline-count'), 10);
+        const suffix = el.getAttribute('data-inline-suffix') || '';
+        const useComma = el.getAttribute('data-inline-comma') === 'true';
+
+        if (prefersReducedMotion || isNaN(target)) {
+          el.classList.add('is-counted');
+          return;
+        }
+
+        const duration = 1050;
+        const startTime = performance.now();
+        function step(now) {
+          const t = clamp((now - startTime) / duration, 0, 1);
+          const eased = 1 - Math.pow(1 - t, 3);
+          const current = Math.round(eased * target);
+          el.textContent = (useComma ? current.toLocaleString('en-US') : String(current)) + suffix;
+          if (t < 1) {
+            requestAnimationFrame(step);
+          } else {
+            el.classList.add('is-counted');
+          }
+        }
+        requestAnimationFrame(step);
+      }
+
+      /* -----------------------------------------------------------------------
+         6. NAVIGATION, RAIL, OVERVIEW GRID & MODE SWITCHER
+         ----------------------------------------------------------------------- */
+      let activeChapterIndex = 0;
+      let lastAppliedChapter = -1;
+      let experienceMode = 'scroll'; // 'scroll' | 'deck'
+      let isLightboxOpen = false;
+      let isOverviewOpen = false;
+
+      let currentScrollY = window.scrollY || 0;
+      let targetScrollY = currentScrollY;
+      let prevScrollY = currentScrollY;
+      let scrollVelocity = 0;
+      let isLerping = false;
+      let deckWheelLock = false;
+      let marqueeOffset = 0;
+
+      function getChapterScrollY(chapterId) {
+        if (chapterId === 'hero') return 0;
+        if (chapterId === 'featured') {
+          if (isStickyHeroReady() && heroStage) {
+            return clamp(heroStage.offsetTop + heroStage.offsetHeight - window.innerHeight, 0, maxScrollableY());
+          }
+          if (flagshipContentLayer) {
+            const offset = window.innerWidth >= 1024 ? 74 : 66;
+            return clamp(flagshipContentLayer.getBoundingClientRect().top + window.scrollY - offset, 0, maxScrollableY());
+          }
+        }
+        const ch = chapters.find(c => c.id === chapterId);
+        if (!ch || !ch.el) return 0;
+        const headerOffset = window.innerWidth >= 1024 ? 74 : 66;
+        return clamp(ch.el.getBoundingClientRect().top + window.scrollY - headerOffset, 0, maxScrollableY());
+      }
+
+      function scrollToChapter(chapterId) {
+        const destY = getChapterScrollY(chapterId);
+        if (prefersReducedMotion) {
+          window.scrollTo(0, destY);
+          currentScrollY = targetScrollY = destY;
+          return;
+        }
+        if (isDesktopSmooth()) {
+          targetScrollY = destY;
+          isLerping = true;
+        } else {
+          window.scrollTo({ top: destY, behavior: 'smooth' });
+        }
+      }
+
+      function positionMorphPill(pillEl, targetEl, containerEl, offsetX = 0) {
+        if (!pillEl || !targetEl || !containerEl) return;
+        const cRect = containerEl.getBoundingClientRect();
+        const tRect = targetEl.getBoundingClientRect();
+        if (tRect.width === 0) return;
+        pillEl.style.opacity = '1';
+        pillEl.style.width = `${tRect.width}px`;
+        pillEl.style.transform = `translate3d(${tRect.left - cRect.left - offsetX}px, 0, 0)`;
+      }
+
+      function buildChapterRail() {
+        if (!railDotsContainer) return;
+        railDotsContainer.innerHTML = '';
+        chapters.forEach((ch) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'rail-btn group relative flex items-center justify-center w-5 h-5 focus:outline-none';
+          btn.setAttribute('aria-label', `Jump to ${ch.label}`);
+          btn.innerHTML = `
+            <span class="pointer-events-none absolute right-7 opacity-0 group-hover:opacity-100 translate-x-1 group-hover:translate-x-0 transition-all duration-200 px-3 py-1 rounded-lg bg-basalt/95 border border-ivory/15 text-xs font-medium text-ivory whitespace-nowrap shadow-cinema">
+              ${ch.num} · ${ch.label}
+            </span>
+            <span class="rail-dot w-2 h-2 rounded-full bg-ivory/25 group-hover:bg-himalayanSand transition-all duration-300"></span>
+          `;
+          btn.addEventListener('click', () => scrollToChapter(ch.id));
+          railDotsContainer.appendChild(btn);
+        });
+      }
+
+      function buildOverviewGrid() {
+        if (!overviewGrid) return;
+        overviewGrid.innerHTML = '';
+        chapters.forEach((ch, idx) => {
+          const card = document.createElement('button');
+          card.type = 'button';
+          card.className = 'overview-card text-left cinema-card rounded-2xl p-5 flex flex-col justify-between gap-3 focus:outline-none';
+          card.innerHTML = `
+            <div class="flex items-center justify-between w-full">
+              <span class="tabular-ui text-xs font-semibold text-amberGold">${ch.num} / 0${chapters.length}</span>
+              <span class="text-xs text-mutedStone">${ch.elev}</span>
+            </div>
+            <div>
+              <h4 class="font-display-bold text-base text-ivory">${ch.title}</h4>
+              <p class="text-[13px] text-mutedStone mt-1 leading-relaxed">${ch.desc}</p>
+            </div>
+          `;
+          card.addEventListener('click', () => {
+            closeOverviewModal();
+            activeChapterIndex = idx;
+            scrollToChapter(ch.id);
+          });
+          overviewGrid.appendChild(card);
+        });
+      }
+
+      function openOverviewModal() {
+        if (!overviewModal) return;
+        isOverviewOpen = true;
+        overviewModal.classList.remove('hidden');
+        overviewModal.classList.add('flex');
+        overviewGrid.querySelectorAll('.overview-card').forEach((card, i) => {
+          card.style.borderColor = i === activeChapterIndex ? 'rgba(224, 162, 84, 0.85)' : '';
+        });
+      }
+
+      function closeOverviewModal() {
+        if (!overviewModal) return;
+        isOverviewOpen = false;
+        overviewModal.classList.add('hidden');
+        overviewModal.classList.remove('flex');
+      }
+
+      if (overviewModal) {
+        overviewModal.addEventListener('click', (e) => {
+          if (e.target === overviewModal) closeOverviewModal();
+        });
+      }
+
+      function toggleFullscreen() {
+        try {
+          if (!document.fullscreenElement) document.documentElement.requestFullscreen();
+          else document.exitFullscreen();
+        } catch (err) {
+          // Graceful no-op if blocked by sandboxed iframe
+        }
+      }
+
+      function updateModePill() {
+        const activeBtn = experienceMode === 'scroll' ? btnModeScroll : btnModeDeck;
+        positionMorphPill(modePill, activeBtn, activeBtn.parentElement, 4);
+
+        if (experienceMode === 'scroll') {
+          btnModeScroll.classList.add('text-obsidian');
+          btnModeScroll.classList.remove('text-mutedStone');
+          btnModeDeck.classList.remove('text-obsidian');
+          btnModeDeck.classList.add('text-mutedStone');
+          deckControls.classList.add('hidden');
+          deckControls.classList.remove('flex');
+        } else {
+          btnModeDeck.classList.add('text-obsidian');
+          btnModeDeck.classList.remove('text-mutedStone');
+          btnModeScroll.classList.remove('text-obsidian');
+          btnModeScroll.classList.add('text-mutedStone');
+          deckControls.classList.remove('hidden');
+          deckControls.classList.add('flex');
+        }
+      }
+
+      function setExperienceMode(mode) {
+        experienceMode = mode;
+        updateModePill();
+        if (mode === 'deck') {
+          scrollToChapter(chapters[activeChapterIndex].id);
+        }
+      }
+
+      function deckStep(delta) {
+        const nextIdx = clamp(activeChapterIndex + delta, 0, chapters.length - 1);
+        activeChapterIndex = nextIdx;
+        scrollToChapter(chapters[nextIdx].id);
+      }
+
+      function syncActiveChapterUI(idx) {
+        const ch = chapters[idx] || chapters[0];
+
+        if (railChapterNum) railChapterNum.textContent = ch.num;
+        if (railElevation) railElevation.textContent = ch.elev;
+        if (deckIndexLabel) deckIndexLabel.textContent = `${ch.num} / 0${chapters.length}`;
+        if (deckTitleLabel) deckTitleLabel.textContent = ch.title;
+
+        // Desktop Nav Sliding Golden Pill
+        let matchedDesktop = null;
+        desktopNavItems.forEach((item) => {
+          const match = item.getAttribute('data-nav-chapter') === ch.id;
+          if (match) {
+            matchedDesktop = item;
+            item.classList.add('text-obsidian', 'font-semibold');
+            item.classList.remove('text-mutedStone', 'hover:text-ivory');
+          } else {
+            item.classList.remove('text-obsidian', 'font-semibold');
+            item.classList.add('text-mutedStone', 'hover:text-ivory');
+          }
+        });
+        if (matchedDesktop) {
+          positionMorphPill(desktopNavPill, matchedDesktop, desktopNav);
+        } else if (desktopNavPill) {
+          desktopNavPill.style.opacity = '0';
+        }
+
+        // Mobile Dock Sliding Amber Pill
+        const mobileTargetKey =
+          ch.id === 'hero' ? 'featured' :
+          ch.id === 'approach' ? 'records' :
+          ch.id === 'capabilities' ? 'work' : ch.id;
+
+        let matchedMobile = null;
+        mobileNavItems.forEach((item) => {
+          const match = item.getAttribute('data-mobile-chapter') === mobileTargetKey;
+          if (match) {
+            matchedMobile = item;
+            item.classList.add('text-amberGold');
+            item.classList.remove('text-mutedStone');
+          } else {
+            item.classList.remove('text-amberGold');
+            item.classList.add('text-mutedStone');
+          }
+        });
+        if (matchedMobile && mobileDock) {
+          positionMorphPill(mobileDockPill, matchedMobile, mobileDock.firstElementChild);
+        }
+
+        // Right-Edge Architectural Rail Dots
+        if (railDotsContainer) {
+          railDotsContainer.querySelectorAll('.rail-dot').forEach((dot, i) => {
+            if (i === idx) {
+              dot.className = 'rail-dot w-2.5 h-6 rounded-full bg-amberGold shadow-amberGlow transition-all duration-300';
+            } else if (i < idx) {
+              dot.className = 'rail-dot w-2 h-2 rounded-full bg-amberGold/60 transition-all duration-300';
+            } else {
+              dot.className = 'rail-dot w-2 h-2 rounded-full bg-ivory/25 group-hover:bg-himalayanSand transition-all duration-300';
+            }
+          });
+        }
+      }
+
+      /* -----------------------------------------------------------------------
+         7. DELTA-TIME NORMALIZED 120HZ PRO-MOTION ANIMATION LOOP
+         ----------------------------------------------------------------------- */
+      function resetStackedHero() {
+        if (!heroContentLayer || !flagshipContentLayer || !heroCinemaFrame) return;
+        heroContentLayer.style.opacity = '1';
+        heroContentLayer.style.transform = 'none';
+        heroContentLayer.style.pointerEvents = 'auto';
+
+        flagshipContentLayer.style.opacity = '1';
+        flagshipContentLayer.style.transform = 'none';
+        flagshipContentLayer.style.pointerEvents = 'auto';
+
+        heroCinemaFrame.style.clipPath = 'none';
+        heroCinemaFrame.style.opacity = '1';
+        if (heroScrimLeft) heroScrimLeft.style.opacity = '1';
+      }
+
+      // Soft Optical Cursor State (Runs inside same ProMotion dt loop!)
+      const opticalCursor = document.getElementById('optical-cursor');
+      const opticalCursorText = document.getElementById('optical-cursor-text');
+      const enableOpticalCursor = !prefersReducedMotion && window.matchMedia('(pointer: fine)').matches && !!opticalCursor;
+      let cursorX = -120, cursorY = -120, cursorTargetX = -120, cursorTargetY = -120;
+
+      if (enableOpticalCursor) {
+        document.addEventListener('mousemove', (e) => {
+          if (window.innerWidth < 900) return;
+          cursorTargetX = e.clientX;
+          cursorTargetY = e.clientY;
+          opticalCursor.classList.add('is-visible');
+        }, { passive: true });
+
+        document.addEventListener('mouseleave', () => {
+          opticalCursor.classList.remove('is-visible');
+        });
+
+        document.addEventListener('mouseover', (e) => {
+          if (window.innerWidth < 900) return;
+          const pillTarget = e.target.closest('[data-cursor-pill]');
+          const interactive = e.target.closest('a, button');
+          if (pillTarget) {
+            opticalCursorText.textContent = pillTarget.getAttribute('data-cursor-pill');
+            opticalCursorText.classList.remove('hidden');
+            opticalCursor.classList.add('is-pill');
+            opticalCursor.classList.remove('is-link');
+          } else if (interactive) {
+            opticalCursorText.classList.add('hidden');
+            opticalCursor.classList.add('is-link');
+            opticalCursor.classList.remove('is-pill');
+          } else {
+            opticalCursorText.classList.add('hidden');
+            opticalCursor.classList.remove('is-link', 'is-pill');
+          }
+        });
+      }
+
+      let lastFrameTime = performance.now();
+
+      function proMotionTick(now) {
+        // Delta-time in seconds, clamped to 50ms so tab switches never stutter
+        const dt = Math.min(Math.max((now - lastFrameTime) / 1000, 0.001), 0.05);
+        lastFrameTime = now;
+
+        // 1. Frame-Rate Independent Desktop LERP Momentum (Mobile stays 100% native touch!)
+        if (isDesktopSmooth() && !prefersReducedMotion && isLerping) {
+          const diff = targetScrollY - currentScrollY;
+          if (Math.abs(diff) > 0.35) {
+            currentScrollY = damp(currentScrollY, targetScrollY, 9.5, dt);
+            window.scrollTo(0, currentScrollY);
+          } else {
+            currentScrollY = targetScrollY;
+            window.scrollTo(0, currentScrollY);
+            isLerping = false;
+          }
+        } else {
+          currentScrollY = window.scrollY || 0;
+          if (!isLerping) targetScrollY = currentScrollY;
+        }
+
+        // Compute normalized scroll velocity (pixels per 16.6ms normalized unit)
+        const rawPerSec = (currentScrollY - prevScrollY) / dt;
+        const normalizedVel = clamp(rawPerSec / 60, -48, 48);
+        scrollVelocity = damp(scrollVelocity, normalizedVel, 10, dt);
+        prevScrollY = currentScrollY;
+
+        const vh = window.innerHeight;
+        const maxScroll = maxScrollableY();
+        const globalP = clamp(currentScrollY / maxScroll, 0, 1);
+
+        rootEl.style.setProperty('--scroll', globalP.toFixed(4));
+        if (topProgressBar) topProgressBar.style.transform = `scaleX(${globalP.toFixed(4)})`;
+        if (railFillLine) railFillLine.style.transform = `scaleY(${globalP.toFixed(4)})`;
+
+        // 2. Smooth Film-Grade Background Color Interpolation
+        applyScrollColorGrade(globalP);
+
+        // 3. Sticky Hero-to-Flagship Cinema Frame Morph
+        const stickyMode = isStickyHeroReady();
+        if (heroStage && heroContentLayer && flagshipContentLayer && heroCinemaFrame) {
+          if (stickyMode) {
+            const stageTravel = Math.max(1, heroStage.offsetHeight - vh);
+            const p = clamp((currentScrollY - heroStage.offsetTop) / stageTravel, 0, 1);
+
+            const heroOp = clamp(1 - p * 2.25, 0, 1);
+            heroContentLayer.style.opacity = heroOp.toFixed(3);
+            heroContentLayer.style.transform = `translate3d(0, ${(-p * 64).toFixed(1)}px, 0) scale(${(1 - p * 0.04).toFixed(4)})`;
+            heroContentLayer.style.pointerEvents = heroOp > 0.25 ? 'auto' : 'none';
+
+            // Full-bleed Hero backdrop morphs into framed 16:9 Flagship showcase with rounded corners
+            const inTop = lerp(0, 15, p);
+            const inBottom = lerp(0, 15, p);
+            const inLeft = lerp(0, 42, p);
+            const inRight = lerp(0, 6.5, p);
+            const radius = lerp(0, 24, p);
+            heroCinemaFrame.style.clipPath = `inset(${inTop.toFixed(2)}% ${inRight.toFixed(2)}% ${inBottom.toFixed(2)}% ${inLeft.toFixed(2)}% round ${radius.toFixed(1)}px)`;
+            heroCinemaFrame.style.opacity = clamp(1 - Math.max(0, (p - 0.64) * 2.7), 0.14, 1).toFixed(3);
+            if (heroScrimLeft) heroScrimLeft.style.opacity = clamp(1 - p * 0.72, 0.28, 1).toFixed(3);
+
+            const fRaw = clamp((p - 0.38) / 0.48, 0, 1);
+            const fEase = 1 - Math.pow(1 - fRaw, 3);
+            flagshipContentLayer.style.opacity = fEase.toFixed(3);
+            flagshipContentLayer.style.transform = `translate3d(0, ${((1 - fEase) * 40).toFixed(1)}px, 0) scale(${(0.955 + fEase * 0.045).toFixed(4)})`;
+            flagshipContentLayer.style.pointerEvents = fEase > 0.35 ? 'auto' : 'none';
+          } else {
+            resetStackedHero();
+          }
+        }
+
+        // 4. Morphing Himalayan Ridge & Contour SVG Parallax
+        if (!prefersReducedMotion && ridgeBack && ridgeMid && contour1 && contour2) {
+          const w1 = Math.sin(globalP * Math.PI * 2.4) * 70;
+          const w2 = Math.cos(globalP * Math.PI * 1.9) * 56;
+          const lift = globalP * 92;
+
+          ridgeBack.setAttribute('d', `M-40,${(620 - lift * 0.45).toFixed(0)} C160,${(520 - w1 * 0.5).toFixed(0)} 340,${(460 + w2 * 0.55).toFixed(0)} 540,${(510 - w2 * 0.4).toFixed(0)} C760,${(565 + w1 * 0.45).toFixed(0)} 940,${(390 - w1 * 0.6).toFixed(0)} 1160,${(440 + w2 * 0.5).toFixed(0)} C1310,${(475 - w2 * 0.3).toFixed(0)} 1400,${(430 + w1 * 0.3).toFixed(0)} 1480,${(455 - lift * 0.3).toFixed(0)} L1480,920 L-40,920 Z`);
+          ridgeMid.setAttribute('d', `M-40,${(695 - lift * 0.55).toFixed(0)} C190,${(605 + w2 * 0.7).toFixed(0)} 380,${(665 - w1 * 0.65).toFixed(0)} 620,${(565 + w1 * 0.5).toFixed(0)} C840,${(475 - w2 * 0.7).toFixed(0)} 1030,${(585 + w2 * 0.55).toFixed(0)} 1250,${(490 - w1 * 0.55).toFixed(0)} C1355,${(445 + w1 * 0.4).toFixed(0)} 1425,${(495 - w2 * 0.35).toFixed(0)} 1480,${(520 - lift * 0.4).toFixed(0)}`);
+          contour1.setAttribute('d', `M-60,${(745 - lift * 0.4).toFixed(0)} C220,${(660 - w1 * 0.8).toFixed(0)} 440,${(730 + w2 * 0.75).toFixed(0)} 710,${(635 - w2 * 0.5).toFixed(0)} C950,${(550 + w1 * 0.7).toFixed(0)} 1170,${(665 - w2 * 0.65).toFixed(0)} 1500,${(560 + w1 * 0.4).toFixed(0)}`);
+          contour2.setAttribute('d', `M-60,${(805 - lift * 0.3).toFixed(0)} C260,${(720 - w1 * 0.6).toFixed(0)} 490,${(795 + w2 * 0.6).toFixed(0)} 760,${(700 - w2 * 0.4).toFixed(0)} C1000,${(620 + w1 * 0.55).toFixed(0)} 1210,${(725 - w2 * 0.5).toFixed(0)} 1500,${(635 + w1 * 0.3).toFixed(0)}`);
+
+          if (horizonArcs) {
+            horizonArcs.style.transform = `rotate(${(-8 + globalP * 26).toFixed(2)}deg) scale(${(0.94 + Math.sin(globalP * Math.PI) * 0.12).toFixed(4)})`;
+          }
+        }
+
+        // 5. Delta-Time Velocity-Reactive Cinema Marquee
+        if (marqueeTrack && !prefersReducedMotion) {
+          const firstSeg = marqueeTrack.firstElementChild;
+          if (firstSeg && firstSeg.offsetWidth > 0) {
+            const pxPerSec = 42 + Math.abs(scrollVelocity) * 14;
+            marqueeOffset = (marqueeOffset + pxPerSec * dt) % firstSeg.offsetWidth;
+            marqueeTrack.style.transform = `translate3d(${-marqueeOffset.toFixed(2)}px, 0, 0)`;
+          }
+        }
+
+        // 6. Apple Scroll-Scrubbed Word-by-Word Manifesto
+        updateManifestoScrub(vh);
+
+        // 7. Scroll-Scrubbed Parallax Image Drift Inside Film Cards (Desktop/Tablet)
+        if (!prefersReducedMotion && window.innerWidth >= 768) {
+          for (let i = 0; i < parallaxImgs.length; i++) {
+            const img = parallaxImgs[i];
+            const rect = img.parentElement.getBoundingClientRect();
+            if (rect.bottom > -80 && rect.top < vh + 80) {
+              const centerP = clamp((rect.top + rect.height * 0.5) / vh, 0, 1);
+              const shiftY = (centerP - 0.5) * 26;
+              img.style.transform = `scale(1.08) translate3d(0, ${shiftY.toFixed(1)}px, 0)`;
+            }
+          }
+        }
+
+        // 8. Scroll-Drawn Career Timeline Golden Spine
+        if (timelineContainer && timelineGoldenSpine) {
+          const tRect = timelineContainer.getBoundingClientRect();
+          const spineP = clamp((vh * 0.68 - tRect.top) / Math.max(1, tRect.height - 60), 0, 1);
+          timelineGoldenSpine.style.transform = `scaleY(${spineP.toFixed(4)})`;
+        }
+
+        // 9. Delta-Time Soft Optical Cursor
+        if (enableOpticalCursor && window.innerWidth >= 900) {
+          cursorX = damp(cursorX, cursorTargetX, 14, dt);
+          cursorY = damp(cursorY, cursorTargetY, 14, dt);
+          opticalCursor.style.transform = `translate3d(${cursorX.toFixed(1)}px, ${cursorY.toFixed(1)}px, 0)`;
+        }
+
+        // 10. Active Chapter Sync
+        let detectedIdx = 0;
+        if (stickyMode && heroStage) {
+          const heroP = clamp((currentScrollY - heroStage.offsetTop) / Math.max(1, heroStage.offsetHeight - vh), 0, 1);
+          if (heroP >= 0.48) detectedIdx = 1;
+        } else if (flagshipContentLayer && flagshipContentLayer.getBoundingClientRect().top <= vh * 0.45) {
+          detectedIdx = 1;
+        }
+        for (let i = 2; i < chapters.length; i++) {
+          const r = chapters[i].el.getBoundingClientRect();
+          if (r.top <= vh * 0.42) detectedIdx = i;
+        }
+        if (globalP > 0.96) detectedIdx = chapters.length - 1;
+
+        if (detectedIdx !== lastAppliedChapter) {
+          activeChapterIndex = detectedIdx;
+          lastAppliedChapter = detectedIdx;
+          syncActiveChapterUI(detectedIdx);
+        }
+
+        requestAnimationFrame(proMotionTick);
+      }
+
+      /* -----------------------------------------------------------------------
+         8. WHEEL, SCROLLBAR HANDOFF, KEYBOARD, SWIPE & ANCHOR HANDLERS
+         ----------------------------------------------------------------------- */
+      window.addEventListener('wheel', (e) => {
+        if (!isDesktopSmooth() || prefersReducedMotion || isLightboxOpen || isOverviewOpen || e.ctrlKey || e.metaKey) return;
+
+        if (experienceMode === 'deck') {
+          e.preventDefault();
+          if (deckWheelLock || Math.abs(e.deltaY) < 18) return;
+          deckWheelLock = true;
+          deckStep(e.deltaY > 0 ? 1 : -1);
+          setTimeout(() => { deckWheelLock = false; }, 540);
+          return;
+        }
+
+        e.preventDefault();
+        const clampedDelta = clamp(e.deltaY, -150, 150);
+        targetScrollY = clamp(targetScrollY + clampedDelta * 1.1, 0, maxScrollableY());
+        isLerping = true;
+      }, { passive: false });
+
+      window.addEventListener('mousedown', () => {
+        if (isLerping) {
+          isLerping = false;
+          targetScrollY = window.scrollY;
+        }
+      });
+
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener('click', (e) => {
+          const id = anchor.getAttribute('href').slice(1);
+          if (chapters.some(c => c.id === id)) {
+            e.preventDefault();
+            scrollToChapter(id);
+          }
+        });
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) return;
+
+        if (e.key === 'Escape') {
+          if (isLightboxOpen) closeFlipTheater();
+          if (isOverviewOpen) closeOverviewModal();
+          return;
+        }
+        if (isLightboxOpen) return;
+
+        if (e.key === 'g' || e.key === 'G') {
+          e.preventDefault();
+          isOverviewOpen ? closeOverviewModal() : openOverviewModal();
+          return;
+        }
+        if (e.key === 'f' || e.key === 'F') {
+          e.preventDefault();
+          toggleFullscreen();
+          return;
+        }
+        if (isOverviewOpen) return;
+
+        if (experienceMode === 'deck') {
+          if (['ArrowRight', 'ArrowDown', 'PageDown', ' '].includes(e.key)) {
+            e.preventDefault();
+            deckStep(1);
+          } else if (['ArrowLeft', 'ArrowUp', 'PageUp'].includes(e.key)) {
+            e.preventDefault();
+            deckStep(-1);
+          } else if (e.key === 'Home') {
+            e.preventDefault();
+            scrollToChapter('hero');
+          } else if (e.key === 'End') {
+            e.preventDefault();
+            scrollToChapter('contact');
+          }
+        } else if (['PageDown', 'PageUp', 'ArrowDown', 'ArrowUp', 'Home', 'End'].includes(e.key)) {
+          isLerping = false;
+        }
+      });
+
+      // Mobile horizontal swipe in DECK mode
+      let touchStartX = 0, touchStartY = 0;
+      document.addEventListener('touchstart', (e) => {
+        if (experienceMode !== 'deck' || isLightboxOpen || isOverviewOpen) return;
+        touchStartX = e.changedTouches[0].screenX;
+        touchStartY = e.changedTouches[0].screenY;
+      }, { passive: true });
+      document.addEventListener('touchend', (e) => {
+        if (experienceMode !== 'deck' || isLightboxOpen || isOverviewOpen) return;
+        const dx = e.changedTouches[0].screenX - touchStartX;
+        const dy = e.changedTouches[0].screenY - touchStartY;
+        if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.35) {
+          deckStep(dx < 0 ? 1 : -1);
+        }
+      }, { passive: true });
+
+      /* -----------------------------------------------------------------------
+         9. INTERSECTION OBSERVERS (HEADINGS, UNFOLD CARDS, ODOMETERS, STATS)
+         ----------------------------------------------------------------------- */
+      function setupObservers() {
+        const revealables = document.querySelectorAll('.unfold-card, .heading-reveal');
+        const odometers = document.querySelectorAll('[data-odometer]');
+        const inlineStats = document.querySelectorAll('[data-inline-count]');
+
+        odometers.forEach(buildOdometerMarkup);
+
+        if (!('IntersectionObserver' in window) || prefersReducedMotion) {
+          revealables.forEach(el => el.classList.add('is-revealed'));
+          odometers.forEach(triggerOdometer);
+          inlineStats.forEach(triggerInlineStat);
+          return;
+        }
+
+        const revealIO = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-revealed');
+              revealIO.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
+        revealables.forEach(el => revealIO.observe(el));
+
+        const odoIO = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              triggerOdometer(entry.target);
+              odoIO.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.25 });
+        odometers.forEach(el => odoIO.observe(el));
+
+        const inlineIO = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              triggerInlineStat(entry.target);
+              inlineIO.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.35 });
+        inlineStats.forEach(el => inlineIO.observe(el));
+      }
+
+      /* -----------------------------------------------------------------------
+         10. TRUE FLIP MORPHING CINEMA THEATER LIGHTBOX
+         ----------------------------------------------------------------------- */
+      const flipBackdrop = document.getElementById('flip-backdrop');
+      const flipClone = document.getElementById('flip-clone');
+      const flipCloneImg = document.getElementById('flip-clone-img');
+      const videoModal = document.getElementById('video-modal');
+      const videoModalCard = document.getElementById('video-modal-card');
+      const videoModalTitle = document.getElementById('video-modal-title');
+      const videoModalMeta = document.getElementById('video-modal-meta');
+      const videoModalLink = document.getElementById('video-modal-link');
+      const videoModalTarget = document.getElementById('video-modal-target');
+      const videoModalIframe = document.getElementById('video-modal-iframe');
+
+      let activeFlipSource = null;
+
+      function openFlipTheater(sourceEl, youtubeId, title, meta, directUrl, startSeconds) {
+        isLightboxOpen = true;
+        activeFlipSource = sourceEl;
+
+        const imgEl = sourceEl ? sourceEl.querySelector('img') : null;
+        const thumbSrc = (imgEl && imgEl.style.display !== 'none')
+          ? (imgEl.currentSrc || imgEl.src)
+          : `https://i.ytimg.com/vi/${youtubeId}/hqdefault.jpg`;
+
+        videoModalTitle.textContent = title || 'Film Screening';
+        videoModalMeta.textContent = meta || 'PARTH MISHRA (ZOOMXSHUTTER)';
+        videoModalLink.href = directUrl || `https://www.youtube.com/watch?v=${youtubeId}`;
+
+        const startParam = startSeconds ? `&start=${startSeconds}` : '';
+        const embedUrl = `https://www.youtube.com/embed/${youtubeId}?autoplay=1&rel=0${startParam}`;
+
+        flipBackdrop.classList.remove('pointer-events-none', 'opacity-0');
+        flipBackdrop.classList.add('opacity-100');
+
+        videoModal.classList.remove('hidden');
+        videoModal.classList.add('flex');
+        videoModalCard.style.opacity = '0';
+        videoModalIframe.style.opacity = '0';
+
+        const firstRect = sourceEl ? sourceEl.getBoundingClientRect() : null;
+        const lastRect = videoModalTarget.getBoundingClientRect();
+
+        if (!prefersReducedMotion && firstRect && firstRect.width > 0 && lastRect.width > 0) {
+          flipCloneImg.src = thumbSrc;
+          flipClone.classList.remove('hidden');
+          flipClone.style.opacity = '1';
+          flipClone.style.transition = 'none';
+          flipClone.style.top = `${lastRect.top}px`;
+          flipClone.style.left = `${lastRect.left}px`;
+          flipClone.style.width = `${lastRect.width}px`;
+          flipClone.style.height = `${lastRect.height}px`;
+
+          const dx = firstRect.left - lastRect.left;
+          const dy = firstRect.top - lastRect.top;
+          const sx = firstRect.width / lastRect.width;
+          const sy = firstRect.height / lastRect.height;
+
+          flipClone.style.transformOrigin = 'top left';
+          flipClone.style.transform = `translate3d(${dx}px, ${dy}px, 0) scale(${sx}, ${sy})`;
+          flipClone.style.borderRadius = '24px';
+
+          flipClone.getBoundingClientRect();
+
+          flipClone.style.transition = 'transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), border-radius 0.45s ease, opacity 0.28s ease';
+          flipClone.style.transform = 'translate3d(0, 0, 0) scale(1, 1)';
+          flipClone.style.borderRadius = '0px';
+
+          setTimeout(() => {
+            if (!isLightboxOpen) return;
+            videoModalCard.style.opacity = '1';
+            videoModalIframe.src = embedUrl;
+          }, 220);
+
+          setTimeout(() => {
+            if (!isLightboxOpen) return;
+            videoModalIframe.style.opacity = '1';
+            flipClone.style.opacity = '0';
+            setTimeout(() => {
+              if (isLightboxOpen) {
+                flipClone.classList.add('hidden');
+                flipClone.style.opacity = '1';
+              }
+            }, 280);
+          }, 440);
+        } else {
+          videoModalCard.style.opacity = '1';
+          videoModalIframe.src = embedUrl;
+          videoModalIframe.style.opacity = '1';
+        }
+      }
+
+      function closeFlipTheater() {
+        if (!isLightboxOpen) return;
+        isLightboxOpen = false;
+        videoModalIframe.src = '';
+        videoModalIframe.style.opacity = '0';
+
+        const lastRect = videoModalTarget.getBoundingClientRect();
+        const firstRect = activeFlipSource ? activeFlipSource.getBoundingClientRect() : null;
+        const sourceVisible = firstRect && firstRect.bottom > 0 && firstRect.top < window.innerHeight && firstRect.width > 0;
+
+        if (!prefersReducedMotion && sourceVisible && lastRect.width > 0) {
+          flipClone.classList.remove('hidden');
+          flipClone.style.opacity = '1';
+          flipClone.style.transition = 'none';
+          flipClone.style.top = `${lastRect.top}px`;
+          flipClone.style.left = `${lastRect.left}px`;
+          flipClone.style.width = `${lastRect.width}px`;
+          flipClone.style.height = `${lastRect.height}px`;
+          flipClone.style.transformOrigin = 'top left';
+          flipClone.style.transform = 'translate3d(0, 0, 0) scale(1, 1)';
+          flipClone.style.borderRadius = '0px';
+
+          videoModalCard.style.opacity = '0';
+          flipBackdrop.classList.remove('opacity-100');
+          flipBackdrop.classList.add('opacity-0', 'pointer-events-none');
+
+          flipClone.getBoundingClientRect();
+
+          const dx = firstRect.left - lastRect.left;
+          const dy = firstRect.top - lastRect.top;
+          const sx = firstRect.width / lastRect.width;
+          const sy = firstRect.height / lastRect.height;
+
+          flipClone.style.transition = 'transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), border-radius 0.38s ease, opacity 0.25s ease 0.14s';
+          flipClone.style.transform = `translate3d(${dx}px, ${dy}px, 0) scale(${sx}, ${sy})`;
+          flipClone.style.borderRadius = '20px';
+          flipClone.style.opacity = '0';
+
+          setTimeout(() => {
+            flipClone.classList.add('hidden');
+            videoModal.classList.add('hidden');
+            videoModal.classList.remove('flex');
+          }, 400);
+        } else {
+          flipBackdrop.classList.remove('opacity-100');
+          flipBackdrop.classList.add('opacity-0', 'pointer-events-none');
+          videoModalCard.style.opacity = '0';
+          videoModal.classList.add('hidden');
+          videoModal.classList.remove('flex');
+        }
+      }
+
+      videoModal.addEventListener('click', (e) => {
+        if (e.target === videoModal) closeFlipTheater();
+      });
+
+      /* -----------------------------------------------------------------------
+         11. INTERACTIVE 5-STAGE PIPELINE, CAREER FILTER & CRAFT TABS
+         ----------------------------------------------------------------------- */
+      const approachData = [
+        {
+          num: '01',
+          title: 'Story & Concept',
+          desc: 'Developing narrative arcs, visual treatments, shot lists, and emotional pacing before engines start — aligning every sequence to brand storytelling.',
+          tags: ['Narrative Arc', 'Shot Lists', 'Visual Direction']
+        },
+        {
+          num: '02',
+          title: 'Remote Field Prep',
+          desc: 'Planning camera kits, drone permissions, exterior/interior vehicle mounts, cold-weather battery protocols, and convoy logistics for hostile terrains.',
+          tags: ['Gear & Rigging', 'Drone Compliance', 'Power & RAID Prep']
+        },
+        {
+          num: '03',
+          title: 'Expedition Cinematography',
+          desc: 'Capturing rolling automotive tracking, golden-hour Himalayan aerials, POV sequences, and authentic human documentary frames from -20°C passes to deserts.',
+          tags: ['Automotive Tracking', 'High-Altitude Aerials', 'Documentary POV']
+        },
+        {
+          num: '04',
+          title: 'Edit, Color & Sound',
+          desc: 'Crafting multi-camera timelines in DaVinci Resolve Studio and Premiere Pro with filmic Log-to-Rec.709 grading, foley, engine SFX, and motion graphics.',
+          tags: ['DaVinci Color Grade', 'Foley & Sound Mix', 'Multi-Cam Edit']
+        },
+        {
+          num: '05',
+          title: 'AI & Final Delivery',
+          desc: 'Accelerating visual polish with Runway, Kling, Veo, Topaz, and Claude motion pipelines — delivering cinema masters, YouTube docs, ads, and 100M+ Reels.',
+          tags: ['AI Visual Tools', 'Luxury Showcase Masters', '100M+ Reel Format']
+        }
+      ];
+
+      const approachBar = document.getElementById('approach-steps-bar');
+      const approachPill = document.getElementById('approach-pill');
+      const approachBtns = Array.from(document.querySelectorAll('.approach-btn'));
+      const approachDetailBox = document.getElementById('approach-detail-box');
+      const approachBigNum = document.getElementById('approach-big-num');
+      const approachTitle = document.getElementById('approach-title');
+      const approachDesc = document.getElementById('approach-desc');
+      const approachTags = document.getElementById('approach-tags');
+      let activeApproachIdx = 0;
+
+      function activateApproachStep(idx) {
+        activeApproachIdx = idx;
+        const activeBtn = approachBtns[idx];
+        const data = approachData[idx];
+        if (!activeBtn || !data) return;
+
+        approachBtns.forEach((btn, i) => {
+          if (i === idx) {
+            btn.classList.add('text-obsidian', 'font-semibold');
+            btn.classList.remove('text-mutedStone', 'hover:text-ivory');
+          } else {
+            btn.classList.remove('text-obsidian', 'font-semibold');
+            btn.classList.add('text-mutedStone', 'hover:text-ivory');
+          }
+        });
+        positionMorphPill(approachPill, activeBtn, approachBar);
+
+        approachDetailBox.style.opacity = '0.25';
+        setTimeout(() => {
+          approachBigNum.textContent = data.num;
+          approachTitle.textContent = data.title;
+          approachDesc.textContent = data.desc;
+          approachTags.innerHTML = data.tags
+            .map(t => `<span class="px-3.5 py-1.5 rounded-full bg-obsidian border border-ivory/14 text-xs text-himalayanSand">${t}</span>`)
+            .join('');
+          approachDetailBox.style.opacity = '1';
+        }, 140);
+      }
+      approachBtns.forEach(btn => btn.addEventListener('click', () => activateApproachStep(parseInt(btn.getAttribute('data-approach-idx'), 10))));
+
+      // Career Filter Bar
+      const expFilterBar = document.getElementById('exp-filter-bar');
+      const expFilterPill = document.getElementById('exp-filter-pill');
+      const expFilterBtns = Array.from(document.querySelectorAll('.exp-filter-btn'));
+      const roleCards = Array.from(document.querySelectorAll('.role-card'));
+      let activeExpFilter = 'all';
+
+      function activateExpFilter(key) {
+        activeExpFilter = key;
+        const activeBtn = expFilterBtns.find(b => b.getAttribute('data-exp-filter') === key);
+        if (!activeBtn) return;
+
+        expFilterBtns.forEach((btn) => {
+          if (btn === activeBtn) {
+            btn.classList.add('text-obsidian', 'font-semibold');
+            btn.classList.remove('text-mutedStone', 'hover:text-ivory');
+          } else {
+            btn.classList.remove('text-obsidian', 'font-semibold');
+            btn.classList.add('text-mutedStone', 'hover:text-ivory');
+          }
+        });
+        positionMorphPill(expFilterPill, activeBtn, expFilterBar);
+
+        roleCards.forEach((card) => {
+          const group = card.getAttribute('data-exp-group');
+          const show = key === 'all' || group === key;
+          if (show) {
+            card.style.display = 'block';
+            requestAnimationFrame(() => {
+              card.style.opacity = '1';
+              card.style.transform = 'none';
+            });
+            if (key === 'commercial') card.classList.add('is-expanded');
+          } else {
+            card.style.opacity = '0';
+            card.style.transform = 'scale(0.98)';
+            setTimeout(() => {
+              if (activeExpFilter !== 'all' && card.getAttribute('data-exp-group') !== activeExpFilter) {
+                card.style.display = 'none';
+              }
+            }, 220);
+          }
+        });
+      }
+      expFilterBtns.forEach(btn => btn.addEventListener('click', () => activateExpFilter(btn.getAttribute('data-exp-filter'))));
+
+      function toggleRoleAccordion(cardEl) {
+        if (cardEl) cardEl.classList.toggle('is-expanded');
+      }
+
+      // Capabilities / Post & AI / Camera Tabs
+      const craftTabsBar = document.getElementById('craft-tabs');
+      const craftTabPill = document.getElementById('craft-tab-pill');
+      const craftTabBtns = Array.from(document.querySelectorAll('.craft-tab-btn'));
+      const craftStage = document.getElementById('craft-stage');
+      const craftPanels = {
+        cap: document.getElementById('craft-panel-cap'),
+        post: document.getElementById('craft-panel-post'),
+        gear: document.getElementById('craft-panel-gear')
+      };
+      let activeCraftTab = 'cap';
+
+      function activateCraftTab(key) {
+        activeCraftTab = key;
+        const activeBtn = craftTabBtns.find(b => b.getAttribute('data-craft-tab') === key);
+        if (!activeBtn) return;
+
+        craftTabBtns.forEach((btn) => {
+          if (btn === activeBtn) {
+            btn.classList.add('text-obsidian', 'font-semibold');
+            btn.classList.remove('text-mutedStone', 'hover:text-ivory');
+          } else {
+            btn.classList.remove('text-obsidian', 'font-semibold');
+            btn.classList.add('text-mutedStone', 'hover:text-ivory');
+          }
+        });
+        positionMorphPill(craftTabPill, activeBtn, craftTabsBar);
+
+        const startH = craftStage.offsetHeight;
+        craftStage.style.height = `${startH}px`;
+
+        Object.entries(craftPanels).forEach(([k, panel]) => {
+          if (k === key) {
+            panel.classList.remove('panel-hidden');
+            panel.classList.add('panel-active');
+          } else {
+            panel.classList.remove('panel-active');
+            panel.classList.add('panel-hidden');
+          }
+        });
+
+        const nextH = craftPanels[key] ? craftPanels[key].offsetHeight : startH;
+        requestAnimationFrame(() => {
+          craftStage.style.height = `${nextH}px`;
+        });
+        setTimeout(() => {
+          craftStage.style.height = 'auto';
+        }, 480);
+      }
+      craftTabBtns.forEach(btn => btn.addEventListener('click', () => activateCraftTab(btn.getAttribute('data-craft-tab'))));
+
+      /* -----------------------------------------------------------------------
+         12. RESILIENT YOUTUBE THUMBNAIL FALLBACKS & CLIPBOARD TOAST
+         ----------------------------------------------------------------------- */
+      function checkYtThumb(imgEl, ytId) {
+        if (imgEl.naturalWidth <= 120 && !imgEl.dataset.fb) {
+          imgEl.dataset.fb = 'hq';
+          imgEl.src = `https://i.ytimg.com/vi/${ytId}/hqdefault.jpg`;
+        }
+      }
+
+      function fallbackYtThumb(imgEl, ytId) {
+        if (!imgEl.dataset.fb) {
+          imgEl.dataset.fb = 'hq';
+          imgEl.src = `https://i.ytimg.com/vi/${ytId}/hqdefault.jpg`;
+        } else {
+          imgEl.style.display = 'none';
+        }
+      }
+
+      let toastTimer = null;
+      const toastBanner = document.getElementById('toast-banner');
+
+      function copyEmail() {
+        const email = 'shutterxzoom@gmail.com';
+        try {
+          const ta = document.createElement('textarea');
+          ta.value = email;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          showToast('Email copied — shutterxzoom@gmail.com');
+        } catch (err) {
+          showToast('Email: shutterxzoom@gmail.com');
+        }
+      }
+
+      function showToast(msg) {
+        if (!toastBanner) return;
+        toastBanner.textContent = msg;
+        toastBanner.classList.remove('opacity-0', 'translate-y-2');
+        toastBanner.classList.add('opacity-100', 'translate-y-0');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastBanner.classList.add('opacity-0', 'translate-y-2');
+          toastBanner.classList.remove('opacity-100', 'translate-y-0');
+        }, 2800);
+      }
+
+      /* -----------------------------------------------------------------------
+         13. INITIALIZATION & RESIZE SYNC
+         ----------------------------------------------------------------------- */
+      function syncAllPills() {
+        updateModePill();
+        syncActiveChapterUI(activeChapterIndex);
+        activateApproachStep(activeApproachIdx);
+        activateExpFilter(activeExpFilter);
+        activateCraftTab(activeCraftTab);
+        if (!isStickyHeroReady()) resetStackedHero();
+      }
+
+      window.addEventListener('resize', syncAllPills, { passive: true });
+
+      // Expose inline handlers globally
+      window.scrollToChapter = scrollToChapter;
+      window.setExperienceMode = setExperienceMode;
+      window.deckStep = deckStep;
+      window.openOverviewModal = openOverviewModal;
+      window.closeOverviewModal = closeOverviewModal;
+      window.toggleFullscreen = toggleFullscreen;
+      window.openFlipTheater = openFlipTheater;
+      window.closeFlipTheater = closeFlipTheater;
+      window.toggleRoleAccordion = toggleRoleAccordion;
+      window.copyEmail = copyEmail;
+      window.checkYtThumb = checkYtThumb;
+      window.fallbackYtThumb = fallbackYtThumb;
+
+      // Boot
+      buildManifestoWords();
+      buildChapterRail();
+      buildOverviewGrid();
+      setupObservers();
+      syncAllPills();
+
+      window.addEventListener('load', () => {
+        document.body.classList.add('hero-ready');
+        syncAllPills();
+        if (document.fonts && document.fonts.ready) {
+          document.fonts.ready.then(syncAllPills);
+        }
+        lastFrameTime = performance.now();
+        requestAnimationFrame(proMotionTick);
+      });
+    })();
+  </script>
+</body>
+</html>
